@@ -1,0 +1,1 @@
+Crédit Agricole haftet nur für Spezifikationen und Funktionen, die im Rahmen dieses Dokuments beschrieben werden. Für Änderungen und/oder Neuimplementierungen sowie daraus resultierende abweichende Nutzungen, die in dieser Dokumentation nicht unterstützt oder beschrieben werden, kann keine Garantie übernommen werden.

@@ -1,0 +1,1 @@
+Crédit Agricole ne sera responsable que des spécifications et fonctions décrites dans cette documentation. Aucune garantie de quelque nature que ce soit ne peut être accordée sur les modifications et/ou les nouvelles applications ainsi qu’une autre utilisation qui n’est pas prise en charge ou décrite dans cette documentation.
