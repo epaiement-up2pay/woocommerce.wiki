@@ -1,4 +1,4 @@
-Alipay Cross-border est l’un des systèmes de portefeuille électronique les plus utilisés en Chine. Il facilite aux consommateurs chinois le paiement des achats effectués sur les sites partenaires internationaux marchands utilisant Renminbi (RMB). Alipay Cross-border effectue l’échange de devise et le commerçant reçoit le paiement dans sa monnaie locale.
+Alipay Cross-border est l’un des systèmes de portefeuille électronique les plus utilisés en Chine. Il facilite aux consommateurs chinois le paiement des achats effectués sur les sites partenaires internationaux marchands utilisant Renminbi (RMB). Alipay Cross-border effectue l’échange de devise et le marchand reçoit le paiement dans sa monnaie locale.
 
 # Configuration Alipay Cross-border
 1. Sélectionnez **WooCommerce/Paramètres.**

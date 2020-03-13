@@ -9,6 +9,7 @@ Install/activate on your web server:
 
 Install the following PHP libraries/modules:
 
+* simplexml
 * cURL
 * ZIP
 * zlib

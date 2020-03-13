@@ -9,6 +9,7 @@ Installer/activer votre serveur Web:
 
 Installez les bibliothèques/modules PHP suivants:
 
+* simplexml
 * cURL
 * ZIP
 * zlib

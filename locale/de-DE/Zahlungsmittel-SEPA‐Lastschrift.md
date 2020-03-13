@@ -20,7 +20,7 @@ Dies hängt stark von den lokalen Bestimmungen und Vorschriften ab. Je nach Herk
 
 Ein deutscher Händler muss eine Creditor ID bei der Bundesbank beantragen. Weitere Informationen zur Beantragung einer Creditor ID finden Sie unter [http://www.bundesbank.de](https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/sepa/glaeubiger-identifikationsnummer/glaeubiger-identifikationsnummer-642830).
 
-Ein österreichischer Händler muss eine Creditor ID bei der Österreichischen Nationalbank beantragen. Weitere Informationen zur Beantragung einer Creditor ID in Österreich finden Sie unter [www.oenb.at](https://www.oenb.at/Statistik/Meldewesen/Meldebestimmungen/Stammdaten/Creditor-ID.html).
+Ein österreichischer Händler muss eine Creditor ID bei der Österreichischen Nationalbank beantragen. Weitere Informationen zur Beantragung einer Creditor ID in Österreich finden Sie unter [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
 
 [![SEPA Creditor](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_3_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_3.png)
 
@@ -77,12 +77,12 @@ Abhängig von Ihren Einstellungen für die **Zahlungsaktion** stehen verschieden
 
  **2. Rückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
 
- **3. Teilrückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](WooCommerce-Refund-Workflow) beschrieben.
+ **3. Teilrückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](Rückerstattung-in-WooCommerce) beschrieben.
 
 ## Zahlungsaktion Direktbuchung
  **1. Rückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
 
- **2. Teilrückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](WooCommerce-Refund-Workflow) beschrieben.
+ **2. Teilrückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](Rückerstattung-in-WooCommerce) beschrieben.
 
 ***
 

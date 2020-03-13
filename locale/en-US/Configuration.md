@@ -15,7 +15,8 @@ Enter the **MAID** as provided in your Crédit Agricole contract. You receive a 
 Enter the **Secret Key** as provided in your Crédit Agricole contract. You receive a unique **Secret Key** for each payment method.
 * **Credentials (Username, Password)** for Crédit Agricole server connection (Crédit Agricole Payment Gateway):  
   * For [going live](Going-Live), you will receive credentials after having concluded a Crédit Agricole contract.  
-  * Click [here](Testing) for test credentials.
+  * Click [here](Testing) for test credentials. 
+
 
 ### Authorization and Purchase
 Two payment actions are generally available:
@@ -30,3 +31,17 @@ Depending on the payment method, you can execute either:
 * **Purchase** only.
 
 For further payment-method-specific configuration, go to the respective payment method configuration page.
+
+
+### Payment Method Logos
+The Crédit Agricole WooCommerce Extension is equipped with default images of payment method logos/icons. You can replace them with your own payment method images:
+
+ 1. **Requirement:** The Crédit Agricole WooCommerce Extension must be [installed](Installation) on your server.
+ 2. On your server, go to ``credit-agricole-woocommerce-extension``/``assets``/``images``.
+ 3. Replace the logos/icons there with your own.
+    - Use the same names as for the default images.  
+    - Format of images must be ``.png``.  
+    - You can find the default images in the [Crédit Agricole WooCommerce Extension Repository](https://github.com/epaiement-up2pay/woocommerce/tree/master/credit-agricole-woocommerce-extension/assets/images).
+
+> _A subsequent update of the Crédit Agricole WooCommerce Extension overwrites all customized images with the latest standard version._  
+> _After an update you have to change your payment method logos/icons again._

@@ -6,7 +6,7 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 3. Scroll down to **Crédit Agricole Credit Card.**</br>
   [![Credit Card Configuration](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
 4. Click either **Crédit Agricole Credit Card** or the **Set up** button (on the right) to open the Credit Card configuration page:</br>
-[![Credit Card Configuration](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
+  [![Credit Card Configuration](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
 
 ## Non 3-D Secure and 3-D Secure Limits
 Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring Non 3-D Secure and 3-D Secure limits.
@@ -33,6 +33,20 @@ Credit Card payment can be performed using two different payment actions:
 **2. Purchase:** Set payment action to **Purchase** to invoice payments of orders automatically.
   * This payment action triggers the transaction type **purchase** for payment method Credit Card.
   * The order created in WooCommerce order management will be labeled as **Processing.**
+
+## Challenge Indicator
+Use this feature to set your preference whether or not each credit card transaction should be subject to [**S**trong **C**ustomer **A**uthentication (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
+
+> _The [**P**ayment **S**ervices **D**irective 2 (PSD2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) aims to reduce fraud in the European e-commerce sector. It makes SCA mandatory for consumer-initiated online payments._
+
+Available options:
+
+* **No preference** (default).
+* **No challenge requested:** Select this option if you do not want to request SCA for each credit card transaction. Selecting this option may lead to a higher conversion rate, but could also increase the probability of fraud.
+
+  > _No shift of liability takes place._
+
+* **Challenge requested:** Select this option to request SCA for each credit card transaction. Selecting this option may help to reduce fraud, but could also lead to a lower conversion rate.
 
 ## Descriptor
 The descriptor is the text representing an order on the consumer's bank statement issued by their credit card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  

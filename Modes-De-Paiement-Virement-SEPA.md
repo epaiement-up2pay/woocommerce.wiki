@@ -2,7 +2,7 @@ Le virement SEPA n’est pas un mode de paiement au sens traditionnel du terme. 
 
 Une configuration correcte du virement SEPA est requise pour pouvoir effectuer les remboursements avec les modes de paiement [iDEAL](Modes-De-Paiement-iDEAL), [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA) et [Sofort.](Modes-De-Paiement-Sofort.)
 
-# Configuration virement SEPA
+# Configuration Virement SEPA
 
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
