@@ -7,7 +7,7 @@
 
 ***
 
-Quelles sont les extensions de boutique Crédit Agricole? Pour en savoir plus, consultez notre page [Informations générales]Crédit-Agricole-Solution-e‐commerce).  
+Quelles sont les extensions de boutique Crédit Agricole? Pour en savoir plus, consultez notre page [Informations générales](Crédit-Agricole-Solution-e‐commerce).  
 Toutes les extensions de boutique Crédit Agricole sont gratuites; assurez-vous d’avoir accepté les [Conditions d’utilisation de Crédit Agricole](Conditions-d’utilisation) et les [Mentions légales](Mentions-légales).
 
 <!--Start Exclusion--><!--Stop Exclusion-->

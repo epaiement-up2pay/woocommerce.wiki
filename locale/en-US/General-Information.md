@@ -8,7 +8,7 @@
  
 ---
 
-What are Crédit Agricole Shop Extensions? Learn more on our [General Information]Crédit-Agricole-Shop-Extensions-General-Information) page.  
+What are Crédit Agricole Shop Extensions? Learn more on our [General Information](Crédit-Agricole-Shop-Extensions-General-Information) page.  
 All Crédit Agricole Shop Extensions are free of charge; please be sure to agree with the [Crédit Agricole Terms of Use](Terms-of-Use) and [Legal Notice](Legal-Notice).
 
 <!--Start Exclusion--><!--Stop Exclusion-->

@@ -1,4 +1,4 @@
-﻿Vous pouvez tester gratuitement tous les modes de paiement. Vous trouvez dans cette page les informations d’identification requises pour le test.
+Vous pouvez tester gratuitement tous les modes de paiement. Vous trouvez dans cette page les informations d’identification requises pour le test.
 
 ## Informations d’identification de test
 L’extension WooCommerce Crédit Agricole est préconfigurée avec les données de test suivantes:
