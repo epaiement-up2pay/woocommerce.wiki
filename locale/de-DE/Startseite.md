@@ -28,6 +28,7 @@ Die Crédit Agricole WooCommerce Extension unterstützt die folgenden Zahlungsmi
 * [eps-Überweisung](Zahlungsmittel-eps‐Überweisung)
 * [Garantierter Kauf auf Rechnung mit Crédit Agricole](Zahlungsmittel-Garantierter-Kauf-auf-Rechnung-mit-Crédit-Agricole)
 * [iDEAL](Zahlungsmittel-iDEAL)
+* [Masterpass](Zahlungsmittel-Masterpass)
 * [Pay by Bank app](Zahlungsmittel-Pay-by-Bank-app)
 * [Kauf auf Rechnung/Vorauskasse](Zahlungsmittel-Kauf-auf-Rechnung-und-Vorauskasse)
 * [PayPal](Zahlungsmittel-PayPal)

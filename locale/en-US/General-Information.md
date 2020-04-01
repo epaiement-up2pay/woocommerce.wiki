@@ -5,7 +5,7 @@
 1. [Download the Crédit Agricole WooCommerce Extension](https://github.com/epaiement-up2pay/woocommerce/releases).
 2. [Install](Installation) it in your shop system.
 3. [Configure](Configuration) your payment methods. Each payment method requires separate configuration.
- 
+
 ---
 
 What are Crédit Agricole Shop Extensions? Learn more on our [General Information](Crédit-Agricole-Shop-Extensions-General-Information) page.  
@@ -30,6 +30,7 @@ The Crédit Agricole WooCommerce Extension supports the following payment method
 * [eps‐Überweisung](eps‐Überweisung)
 * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
 * [iDEAL](iDEAL)
+* [Masterpass](Masterpass)
 * [Pay by Bank app](Pay-by-Bank-app)
 * [Payment On Invoice / Payment In Advance](Payment-on-Invoice-and-Payment-in-Advance)
 * [PayPal](PayPal)
@@ -39,7 +40,7 @@ The Crédit Agricole WooCommerce Extension supports the following payment method
 
 You can test all listed payment methods for free.
 
-> _For real-life transactions you may only use those payment methods you have purchased and which have been enabled by Crédit Agricole. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._ 
+> _For real-life transactions you may only use those payment methods you have purchased and which have been enabled by Crédit Agricole. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._
 
 ## Supported Languages
 

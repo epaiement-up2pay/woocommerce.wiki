@@ -27,6 +27,7 @@ L’extension WooCommerce Crédit Agricole prend en charge les modes de paiement
 * [eps-Überweisung](Modes-De-Paiement-eps‐Überweisung)
 * [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Crédit-Agricole)
 * [iDEAL](Modes-De-Paiement-iDEAL)
+* [Masterpass](Modes-De-Paiement-Masterpass)
 * [Pay by Bank app](Modes-De-Paiement-Pay-by-Bank-app)
 * [Paiement sur facture / Paiement anticipé](Modes-De-Paiement-Paiement-sur-facture-et-Paiement-anticipé)
 * [PayPal](Modes-De-Paiement-PayPal)

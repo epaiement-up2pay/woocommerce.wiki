@@ -34,6 +34,20 @@ Eine Kreditkartenzahlung kann mit zwei verschiedenen Zahlungsaktionen durchgefü
   * Diese Zahlungsaktion löst den Transaktionstyp **purchase** für das Zahlungsmittel Kreditkarte aus.
   * Die in der WooCommerce-Auftragsverwaltung erstellte Bestellung wird als **In Bearbeitung** gekennzeichnet.
 
+## Sicherheitsabfrage
+Verwenden Sie diese Funktion, um festzulegen, ob jede Kreditkartentransaktion einer [starken Kundenauthentifizierung (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA) unterliegen soll oder nicht.
+
+> _Die [Zweite EU-Zahlungsdiensterichtlinie (PSD2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) hat zum Ziel, Betrug im europäischen E-Commerce-Sektor zu reduzieren. Sie macht SCA für vom Konsumenten initiierte Online-Zahlungen verpflichtend._
+
+Verfügbare Optionen:
+
+* **Keine Präferenz** (Standard).
+* **Keine Sicherheitsabfrage anfordern:** Wählen Sie diese Option, wenn Sie SCA nicht für jede Kreditkartentransaktion anfordern möchten. Das kann Ihre Umsatzrate steigern, die Betrugswahrscheinlichkeit jedoch ebenso erhöhen.
+
+  > _Es besteht keine Haftungsumkehr._
+
+* **Sicherheitsabfrage anfordern:** Wählen Sie diese Option, um SCA für jede Kreditkartentransaktion anzufordern. Das kann dazu beitragen, Betrug zu reduzieren, könnte jedoch auch Ihre Umsatzrate senken.
+
 ## Deskriptor
 Der Deskriptor ist der Text, der die Bestellung eines Konsumenten beschreibt. Dieser Text ist auf dem vom Kreditkartenunternehmen ausgestellten Kontoauszug ersichtlich. Der Deskriptor liefert dem Konsumenten Informationen, indem er eine bestimmte Belastung des Konsumentenkontos mit dem dazugehörigen Kauf in Ihrem Onlineshop in Verbindung bringt.  
 
