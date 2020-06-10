@@ -1,1 +1,1 @@
-<sup>&copy; 2019 [Crédit Agricole](https://www.ca-moncommerce.com/) - [Conditions d’utilisation](Conditions-d’utilisation) - [Mentions légales](Mentions-légales) - [Crédit Agricole Solution e-commerce](Crédit-Agricole-Solution-e‐commerce)</sup>
+<sup>&copy; 2020 [Crédit Agricole](https://www.ca-moncommerce.com/) - [Conditions d’utilisation](Conditions-d’utilisation) - [Mentions légales](Mentions-légales) - [Crédit Agricole Solution e-commerce](Crédit-Agricole-Solution-e‐commerce)</sup>

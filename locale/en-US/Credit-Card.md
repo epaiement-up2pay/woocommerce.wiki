@@ -5,23 +5,23 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 2. Click the **Payments** tab.
 3. Scroll down to **Crédit Agricole Credit Card.**</br>
   [![Credit Card Configuration](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
-4. Click either **Crédit Agricole Credit Card** or the **Set up** button (on the right) to open the Credit Card configuration page:</br>
+4. Click either **Crédit Agricole Credit Card** or the **Set up** button (on the right) to open the configuration page:</br>
   [![Credit Card Configuration](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
 
-## Non 3-D Secure and 3-D Secure Limits
-Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring Non 3-D Secure and 3-D Secure limits.
+## Non 3D Secure and 3D Secure Limits
+Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring Non 3D Secure and 3D Secure limits.
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by extension settings.   
 
 The following six examples assist you in setting the limits according to the order value:
 [![3D Limits](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png)
 
-### 3-D Secure Only via 3-D Secure MAID
+### 3D Secure Only via 3D Secure MAID
 
-You can also require 3-D Secure for all payments by entering only your **3-D Secure MAID** and **3-D Secure Secret Key.** The **MAID** and **Secret Key** fields remain empty:
-[![Configuration for 3-D Secure](img/thumbs/Credit_Agricole_Credit_Card_Configuration_2_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_2.png)
+You can also require 3D Secure for all payments by entering only your **3D Secure MAID** and **3D Secure Secret Key.** The **MAID** and **Secret Key** fields remain empty:
+[![Configuration for 3D Secure](img/thumbs/Credit_Agricole_Credit_Card_Configuration_2_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_2.png)
 
-In this case, the 3-D Secure limits set are not considered, and all payments are processed with 3-D Secure.
+In this case, the 3D Secure limits set are not considered, and all payments are processed with 3D Secure.
 
 ## Payment Action
 Credit Card payment can be performed using two different payment actions:  

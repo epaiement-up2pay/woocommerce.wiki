@@ -1,15 +1,15 @@
-L’application Pay by Bank de Mastercard facilite les virements bancaires mobiles. Les consommateurs peuvent effectuer des paiements via l’application de leur banque sans avoir à saisir leurs données de paiement et mots de passe.
+Pay by Bank app de Mastercard facilite les virements bancaires mobiles. Les consommateurs peuvent effectuer des paiements via l’application de leur banque sans avoir à saisir leurs données de paiement et mots de passe.
 
-L’application Pay by Bank n’est actuellement *disponible qu’au Royaume-Uni.* L’application Pay by Bank peut être utilisée avec l’application Pingit de Barclays et avec les autres banques qui seront affiliées.
+Pay by Bank app n’est actuellement *disponible qu’au Royaume-Uni.* Pay by Bank app peut être utilisée avec l’application Pingit de Barclays et avec les autres banques qui seront affiliées.
 
-# Configuration application Pay by Bank
+# Configuration Pay by Bank app
 1. Sélectionnez **WooCommerce/Paramétres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Crédit Agricole application Pay by Bank.**
-4. Cliquez sur **Crédit Agricole application Pay by Bank** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration de l’application Pay by Bank.
+3. Défilez jusqu’à **Pay by Bank app.**
+4. Cliquez sur **Pay by Bank app** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration.
 
 ## Action de paiement
-L’application Pay by Bank n’autorise que l’action de paiement **Achat,** et le type de transaction **débit** est déclenché avec l’application Pay by Bank.  
+Les transactions par Pay by Bank app n’admettent que l’option **Achat** et la transaction **Débit** est déclenchée avec le mode de paiement Pay by Bank app.  
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
@@ -18,7 +18,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Si le descripteur est **Désactivé,** l’émetteur/acquéreur génère une entrée par défaut pour chaque achat.
 
-* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande. Pour modifier le descripteur, utilisez `` create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``. Longueur max.: 64 caractères.
+* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande. Pour modifier le descripteur, utilisez `` create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``. Longueur max. : 64 caractères.
 
 Activez cette option pour envoyer le descripteur à chaque demande/réponse.
 
@@ -33,11 +33,11 @@ Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle d
 
 Cliquez sur un **identifiant de la transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées.
 
-L’application Pay by Bank prend en charge l’opération de traitement ultérieur **Remboursement.**
+Pay by Bank app prend en charge l’opération de traitement ultérieur **Remboursement.**
 
-Le type de transaction **Remboursement-débit** est déclenché si vous cliquez sur le bouton **Remboursement**. Le paiement/la facture sera remboursé et la commande correspondante dans la gestion des commandes WooCommerce sera mise à jour pour indiquer le statut **Remboursé.**
+Le type de transaction **Remboursement de débit** est déclenché si vous cliquez sur le bouton **Remboursement**. Le paiement/la facture sera remboursé et la commande correspondante dans la gestion des commandes WooCommerce sera mise à jour pour indiquer le statut **Remboursé.**
 
-Le type de transaction **Remboursement-débit** est déclenché si vous cliquez sur le bouton **Remboursement partiel**. Cette opération de traitement ultérieur peut être déclenchée dans la gestion des commandes WooCommerce, comme décrit dans le [processus de remboursement WooCommerce](https://github.com/epaiement-up2pay/woocommerce/wiki/WooCommerce-Refund-Workflow).
+Le type de transaction **Remboursement de débit** est déclenché si vous cliquez sur le bouton **Remboursement partiel**. Cette opération de traitement ultérieur peut être déclenchée dans la gestion des commandes WooCommerce, comme décrit dans le [processus de remboursement WooCommerce](https://github.com/epaiement-up2pay/woocommerce/wiki/WooCommerce-Refund-Workflow).
 
 ***
 

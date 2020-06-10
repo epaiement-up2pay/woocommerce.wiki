@@ -5,7 +5,7 @@ Wenn Sie an unseren Lösungen interessiert sind oder Fragen zu Crédit Agricole 
 
 **Crédit Agricole S.A.**
 
-- Siège social: 12, Place des États-Unis (92127) MONTROUGE, France
+- Hauptsitz: 12, Place des États-Unis (92127) MONTROUGE, France
 - Support
   - E-Mail: support-epaiement@up2pay.fr
 

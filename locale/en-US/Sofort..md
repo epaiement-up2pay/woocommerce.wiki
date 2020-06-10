@@ -5,7 +5,7 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 2. Click the **Payments** tab.
 3. Scroll down to **Crédit Agricole Sofort.**</br>
 [![List of payments](img/thumbs/Credit_Agricole_Sofort_1_700px.png)](img/Credit_Agricole_Sofort_1.png)
-4. Click either **Crédit Agricole Sofort.** or the **Set up** button (on the right) to open the Sofort configuration page:</br>
+4. Click either **Crédit Agricole Sofort.** or the **Set up** button (on the right) to open the configuration page:</br>
 [![Sofort. Configuration](img/thumbs/Credit_Agricole_Sofort_config_2_700px.png)](img/Credit_Agricole_Sofort_config_2.png)
 
 ## Payment Action
@@ -35,7 +35,7 @@ Click a **Transaction ID** to open the transaction detail view. It shows all ava
 
 Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
 ***
 
 Please be aware that stock management is not included in the post-processing operations triggered in the Crédit Agricole extension but only in WooCommerce order management.

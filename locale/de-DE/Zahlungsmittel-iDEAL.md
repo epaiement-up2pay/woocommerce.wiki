@@ -5,7 +5,7 @@ iDEAL ist ein beliebtes Zahlungsmittel im E-Commerce in den Niederlanden. Die Ko
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole iDEAL.**</br>
   [![iDEAL-Konfiguration](img/thumbs/Credit_Agricole_iDEAL_option_700px.png)](img/Credit_Agricole_iDEAL_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole iDEAL** oder auf die Schaltfläche **Einrichten** (rechts), um die iDEAL-Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole iDEAL** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
   [![iDEAL-Konfiguration](img/thumbs/Credit_Agricole_iDEAL_Configuration_700px.png)](img/Credit_Agricole_iDEAL_Configuration_new.png)
 
 ## Zahlungsaktion
@@ -39,7 +39,7 @@ Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öf
 
 iDEAL unterstützt die Folgeoperation **Rückerstattung** per SEPA-Überweisung. Weitere Informationen zur Aktivierung und Konfiguration von Rückerstattungen für iDEAL finden Sie auf der Seite [SEPA-Überweisung.](Zahlungsmittel-SEPA‐Überweisung)
 
-**Rückerstattung** löst den Transaktionstyp **sepacredit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
+**Rückerstattung** löst den Transaktionstyp **credit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
 ***
 
 Bitte beachten Sie, dass die Bestandsverwaltung nicht in den Folgeoperationen enthalten ist, die in der Crédit Agricole Extension ausgelöst werden, sondern nur in der Auftragsverwaltung von WooCommerce.

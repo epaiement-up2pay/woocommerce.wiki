@@ -5,7 +5,7 @@ eps-Überweisung (elektronischer Zahlungsstandard) ist eines der beliebtesten Za
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole eps-Überweisung.**</br>
   [![Konfiguration eps-Überweisung](img/thumbs/Credit_Agricole_eps_config_700px.png)](img/Credit_Agricole_eps_config.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole eps-Überweisung** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu eps-Überweisung zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole eps-Überweisung** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
   [![Konfiguration eps-Überweisung](img/thumbs/Credit_Agricole_eps_config_2_700px.png)](img/Credit_Agricole_eps_config_2.png)
 
 ## Zahlungsaktion

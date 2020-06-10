@@ -1,55 +1,55 @@
-La carte de crédit est l’un des modes de paiement les plus fréquemment utilisés dans le monde. Elle permet au consommateur (détenteur de la carte) d’acheter des marchandises et services en utilisant une carte de crédit (virtuelle).
+Le paiement par carte est l’un des modes de paiement les plus fréquemment utilisés dans le monde. Il permet au consommateur (détenteur de la carte) d’acheter des marchandises et services en utilisant une carte (virtuelle).
 
-# Configuration Carte de crédit
+# Configuration Carte
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Crédit Agricole Carte de crédit.**</br>
-  [![Configuration Carte de crédit](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
-4. Cliquez sur **Crédit Agricole Carte de crédit** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration Carte de crédit :</br>
-  [![Configuration Carte de crédit](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
+3. Défilez jusqu’à **Carte.**</br>
+  [![Configuration Carte](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
+4. Cliquez sur **Carte** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :</br>
+  [![Configuration Carte](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
 
-## Plafonds avec et sans 3-D Secure
-En fonction de la valeur de la commande, vous devrez envisager de réduire les risques de non-paiement et simplifier le processus de paiement. Par conséquent, l’extension permet de configurer des plafonds avec et sans 3-D Secure.
+## Plafonds avec et sans 3D Secure
+En fonction de la valeur de la commande, vous devrez envisager de réduire les risques de non-paiement et simplifier le processus de paiement. Par conséquent, l’extension permet de configurer des plafonds avec et sans 3D Secure.
 
 Les paramètres des valeurs plafond définies ici doivent correspondre aux valeurs plafond définies dans votre contrat acquéreur. Les paramètres du contrat d’acquisition ne peuvent pas être annulés par les paramètres de l’extension.   
 
 Les six exemples ci-après vous aident à définir les plafonds en fonction de la valeur de la <br/> commande : <br/>
 [![Plafonds 3D](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png)
 
-### 3-D Secure uniquement via MAID 3-D Secure
+### 3D Secure uniquement via MAID 3D Secure
 
-Vous pouvez également exiger que tous vos paiements soient effectués avec 3-D Secure en saisissant uniquement votre **MAID 3-D Secure** et votre **Secret Key 3-D Secure.** Les champs **MAID** et **Secret Key** sont vides :
-[![Configuration de 3-D Secure](img/thumbs/Credit_Agricole_Credit_Card_Configuration_2_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_2.png)
+Vous pouvez également exiger que tous vos paiements soient effectués avec 3D Secure en saisissant uniquement votre **MAID 3D Secure** et votre **Secret Key 3D Secure.** Les champs **MAID** et **Secret Key** sont vides :
+[![Configuration de 3D Secure](img/thumbs/Credit_Agricole_Credit_Card_Configuration_2_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_2.png)
 
-Dans ce cas de figure, les valeurs plafonds 3-D Secure définies ne sont pas prises en compte et tous les paiements sont traités avec 3-D Secure.
+Dans ce cas de figure, les valeurs plafonds 3D Secure définies ne sont pas prises en compte et tous les paiements sont traités avec 3D Secure.
 
 ## Action de paiement
-Deux actions de paiement différentes sont possibles avec le mode de paiement Carte de crédit :  
+Deux actions de paiement différentes sont possibles avec le mode de paiement Carte :  
 
 **1. Autorisation :** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
-  * Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **autorisation.**
+  * Cette action de paiement du mode de paiement Carte déclenche le type de transaction **Autorisation.**
   * La commande créée dans la gestion des commandes WooCommerce aura le statut **Autorisé.**
 
 **2. Achat :** Définit l’action de paiement sur **Achat** pour facturer automatiquement les paiements des commandes.
-  * Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **Achat.**
+  * Cette action de paiement du mode de paiement Carte déclenche le type de transaction **Achat.**
   * La commande créée dans la gestion des commandes WooCommerce aura le statut **En cours de traitement.**
 
 ## Indicateur de défi
-Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte de crédit à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
+Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
 
 > _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
 
 Options disponibles :
 
 * **Pas de préférence** (par défaut).
-* **Aucun défi demandé :** Sélectionnez cette option si vous ne voulez pas demander une SCA pour chaque transaction par carte de crédit. Si cette option est sélectionnée, il peut y avoir un taux de change plus élevé mais également une augmentation du risque de fraude.
+* **Aucun défi demandé :** Sélectionnez cette option si vous ne voulez pas demander une SCA pour chaque transaction par carte. Si cette option est sélectionnée, il peut y avoir un taux de change plus élevé mais également une augmentation du risque de fraude.
 
   > _Aucun transfert de responsabilité n’a lieu._
 
-* **Défi demandé :** Sélectionnez cette option pour demander une SCA pour chaque transaction par carte de crédit. Si cette option est sélectionnée, cela peut réduire la fraude mais également entraîner un taux de change plus faible.
+* **Défi demandé :** Sélectionnez cette option pour demander une SCA pour chaque transaction par carte. Si cette option est sélectionnée, cela peut réduire la fraude mais également entraîner un taux de change plus faible.
 
 ## Descripteur
-Le descripteur est le texte décrivant une commande sur le relevé bancaire du consommateur émis par sa compagnie de cartes de crédit. Il fournit des informations sur le consommateur en reliant un achat dans votre boutique à un débit spécifique sur le compte du consommateur.  
+Le descripteur est le texte décrivant une commande sur le relevé bancaire du consommateur émis par sa compagnie de cartes. Il fournit des informations sur le consommateur en reliant un achat dans votre boutique à un débit spécifique sur le compte du consommateur.  
 
 * Si le descripteur est **Désactivé,** l’émetteur/acquéreur génère une entrée par défaut pour chaque achat.
 
@@ -83,13 +83,13 @@ Si cette option est **Activée,** des données supplémentaires seront envoyées
 
 [![Paiement en un clic](img/thumbs/Credit_Agricole_Credit_Card_Configuration_3_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_3.png)
 
-Les paiements par carte de crédit avec l’extension Crédit Agricole prennent en charge les *paiements récurrents,* permettant au consommateur de procéder au règlement sans avoir à saisir de nouveau les données de sa carte de crédit.
+Les paiements par carte avec l’extension Crédit Agricole prennent en charge les *paiements récurrents,* permettant au consommateur de procéder au règlement sans avoir à saisir de nouveau les données de sa carte.
 
 ### Activer le paiement en un clic
 
-Si cette option est **Activée,** les consommateurs seront invités à enregistrer les données de leur carte de crédit pour une utilisation ultérieure (paiements récurrents, paiement en un clic).
+Si cette option est **Activée,** les consommateurs seront invités à enregistrer les données de leur carte pour une utilisation ultérieure (paiements récurrents, paiement en un clic).
 
-La carte de crédit figurera dans la liste des modes de paiement disponibles lorsque le consommateur procédera au règlement la prochaine fois. Les données de la carte de crédit ne doivent pas être modifiées et peuvent être supprimées à tout moment.
+**Carte** figurera dans la liste des modes de paiement disponibles lorsque le consommateur procédera au règlement la prochaine fois. Les données de la carte ne doivent pas être modifiées et peuvent être supprimées à tout moment.
 
 # Opérations de traitement ultérieur prises en charge
 
@@ -101,21 +101,21 @@ Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de 
 
 ![Transaction via la passerelle de paiement Crédit Agricole](img/Credit_Agricole_PPO_Credit_Card.png)
 
-En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les traitements ultérieurs Carte de crédit :
+En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur par carte :
 
-## Action de paiement : autorisation
- **1. Annuler :** Déclenche le type de transaction **annulation-autorisation.** Le paiement sera annulé et la commande correspondante mise à jour au statut **Annulé** dans la gestion des commandes WooCommerce.
+## Action de paiement : Autorisation
+ **1. Annuler :** Déclenche le type de transaction **Annulation autorisation.** Le paiement sera annulé et la commande correspondante mise à jour au statut **Annulé** dans la gestion des commandes WooCommerce.
 
- **2. Capture de données :** Déclenche le type de transaction **capture de données-autorisation.** Le paiement sera capturé/facturé et la commande correspondante mise à jour au statut **En cours de traitement** dans la gestion des commandes WooCommerce.
+ **2. Capture :** Déclenche le type de transaction **Autorisation de capture.** Le paiement sera capturé/facturé et la commande correspondante mise à jour au statut **En cours de traitement** dans la gestion des commandes WooCommerce.
 
- **3. Remboursement :** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé et la commande correspondante mise à jour au statut **Remboursé** dans la gestion des commandes WooCommerce.
+ **3. Remboursement :** Déclenche le type de transaction **Capture du remboursement.** Le paiement/la facture sera remboursé et la commande correspondante mise à jour au statut **Remboursé** dans la gestion des commandes WooCommerce.
 
- **4. Remboursement partiel :** Déclenche le type de transaction **remboursement-capture de données.** Cette opération de traitement ultérieur peut être déclenchée dans la gestion des commandes WooCommerce, comme décrit dans le [processus de remboursement WooCommerce](Processus-de-remboursement-WooCommerce).
+ **4. Remboursement partiel :** Déclenche le type de transaction **Capture du remboursement.** Cette opération de traitement ultérieur peut être déclenchée dans la gestion des commandes WooCommerce, comme décrit dans le [processus de remboursement WooCommerce](Processus-de-remboursement-WooCommerce).
 
-## Action de paiement : achat
- **1. Remboursement :** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé et la commande correspondante mise à jour au statut **Remboursé** dans la gestion des commandes WooCommerce.
+## Action de paiement : Achat
+ **1. Remboursement :** Déclenche le type de transaction **Remboursement achat.** Le paiement/la facture sera remboursé et la commande correspondante mise à jour au statut **Remboursé** dans la gestion des commandes WooCommerce.
 
- **2. Remboursement partiel :** Déclenche le type de transaction **remboursement-achat.** Cette opération de traitement ultérieur peut être déclenchée dans la gestion des commandes WooCommerce, comme décrit dans le [processus de remboursement WooCommerce](Processus-de-remboursement-WooCommerce).
+ **2. Remboursement partiel :** Déclenche le type de transaction **Remboursement achat.** Cette opération de traitement ultérieur peut être déclenchée dans la gestion des commandes WooCommerce, comme décrit dans le [processus de remboursement WooCommerce](Processus-de-remboursement-WooCommerce).
 
 ***
 

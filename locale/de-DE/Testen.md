@@ -6,7 +6,7 @@ Die Crédit Agricole WooCommerce Extension ist mit Testdaten für folgende Felde
 * Crédit Agricole Server Adresse (URL)
   * Testumgebung: `https://api-test.secure.epaiement-up2pay.fr/`
   * _Für den Produktivbetrieb verwenden Sie bitte einen Endpoint wie z. B. </br> `https://api.secure.epaiement-up2pay.fr/`_
-* Für Kreditkarte: Crédit Agricole Payment Page v2 Adresse (URL WPP v2)
+* Für Kreditkarte: Crédit Agricole Payment Page v2 Adresse (WPP v2 URL)
   * Testumgebung: `https://page-test.secure.epaiement-up2pay.fr/`
   * _Für den Produktivbetrieb verwenden Sie bitte einen Endpoint wie z. B. </br> `https://page.secure.epaiement-up2pay.fr/`_
 * Benutzername (Username)
@@ -27,10 +27,10 @@ Die folgenden Test-Zugangsdaten gelten für die entsprechende Zahlungsmittelumge
 | Visa | 4012000300001003 | 01/2023 | 003 | wirecard |
 
 > Für zusätzliche Informationen und Test-Zugangsdaten, siehe
-- [Test-Zugangsdaten für Zahlungen mit Kreditkarte](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
-- [Test-Kreditkarten ohne 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
-- [Test-Kreditkarten mit 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
-- [Test-Kreditkarten mit 3D Secure 2](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)
+> - [Test-Zugangsdaten für Zahlungen mit Kreditkarte](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
+> - [Test-Kreditkarten ohne 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
+> - [Test-Kreditkarten mit 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
+> - [Test-Kreditkarten mit 3D Secure 2](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)
 
 ### Testen von Zahlungen mit Alipay Cross-border
 
@@ -44,7 +44,7 @@ Die folgenden Test-Zugangsdaten gelten für die entsprechende Zahlungsmittelumge
 
 Geben Sie ein Geburtsdatum ein (Mindestalter: 18).
 
-> Für zusätzliche Informationen und Test-Zugangsdaten, siehe [Garantierter Kauf auf Rechnung mit Crédit Agricole Test-Zugangsdaten](https://doc.wirecard.com/GuaranteedInvoice_Main.html#GuaranteedInvoice_TestCredentials).
+> Für zusätzliche Informationen und Test-Zugangsdaten, siehe [Garantierter Kauf auf Rechnung mit Crédit Agricole Test-Zugangsdaten](https://doc.wirecard.com/PaymentInvoice_Main.html#API_PaymentInvoice_TestCredentials).
 
 ### Testen von Zahlungen mit iDEAL
 
@@ -52,7 +52,7 @@ Wählen Sie eine Bank aus und bestätigen Sie die Transaktion. Es sind keine wei
 
 > Für zusätzliche Informationen und Test-Zugangsdaten, siehe [iDEAL Test-Zugangsdaten](https://doc.wirecard.com/iDEAL_Main.html#iDEAL_TestCredentials).
 
-### Testen von Zahlungen mit Kauf auf Rechnung/Vorauskasse
+### Testen von Zahlungen mit Kauf auf Rechnung / Vorauskasse
 
 Es sind keine weiteren Eingaben erforderlich.
 

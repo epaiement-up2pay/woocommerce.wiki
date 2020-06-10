@@ -8,7 +8,7 @@ With SEPA Direct Debit Core, creditors may collect payments in EUR both domestic
 2. Click the **Payments** tab.
 3. Scroll down to **Crédit Agricole SEPA Direct Debit.**</br>
 [![List of payments](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_1_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_1.png)
-4. Click either **Crédit Agricole SEPA Direct Debit** or the **Set up** button (on the right) to open the SEPA Direct Debit configuration page:</br>
+4. Click either **Crédit Agricole SEPA Direct Debit** or the **Set up** button (on the right) to open the configuration page:</br>
 [![SEPA Configuration](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_config_2_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_config_2.png)
 
 ## Creditor ID
@@ -73,14 +73,14 @@ Depending on your **Payment Action** settings, there are different options for S
 ## Payment Action Authorization
  **1. Capture:** Triggers transaction type **debit.** The payment will be captured/invoiced, and the corresponding order in WooCommerce order management will be updated to status **Processing.**
 
- **2. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
+ **2. Refund:** Triggers transaction type **credit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
 
- **3. Partial-Refund:** Triggers transaction type **sepacredit.** This post-processing operation can be triggered in the WooCommerce order management as described in the [WooCommerce Refund Workflow](WooCommerce-Refund-Workflow).
+ **3. Partial-Refund:** Triggers transaction type **credit.** This post-processing operation can be triggered in the WooCommerce order management as described in the [WooCommerce Refund Workflow](WooCommerce-Refund-Workflow).
 
 ## Payment Action Purchase
- **1. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
+ **1. Refund:** Triggers transaction type **credit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
 
- **2. Partial-Refund:** Triggers transaction type **sepacredit.** This post-processing operation can be triggered in the WooCommerce order management as described in the [WooCommerce Refund Workflow](WooCommerce-Refund-Workflow).
+ **2. Partial-Refund:** Triggers transaction type **credit.** This post-processing operation can be triggered in the WooCommerce order management as described in the [WooCommerce Refund Workflow](WooCommerce-Refund-Workflow).
 
 ***
 

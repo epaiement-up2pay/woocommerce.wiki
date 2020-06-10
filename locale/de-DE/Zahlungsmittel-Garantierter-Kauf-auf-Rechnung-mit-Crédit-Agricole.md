@@ -5,7 +5,7 @@ Garantierter Kauf auf Rechnung ermöglicht es dem Konsumenten, nach Erhalt der W
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole Garantierter Kauf auf Rechnung mit Crédit Agricole.**</br>
   [![Konfiguration von Garantierter Kauf auf Rechnung mit Crédit Agricole](img/thumbs/Credit_Agricole_Guaranteed_Invoice_option_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Garantierter Kauf auf Rechnung mit Crédit Agricole** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu Garantierter Kauf auf Rechnung mit Crédit Agricole zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Garantierter Kauf auf Rechnung mit Crédit Agricole** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
   [![Konfiguration von Garantierter Kauf auf Rechnung mit Crédit Agricole](img/thumbs/Credit_Agricole_Guaranteed_Invoice_Configuration_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_Configuration.png)
 
 ## Zahlungsaktion
@@ -13,7 +13,7 @@ Transaktionen mit Garantierter Kauf auf Rechnung mit Crédit Agricole erlauben n
 
 Nach Genehmigung durch den Konsumenten kann die Bestellung für den Versand vorbereitet werden. Die erforderliche Zahlungsreferenz für Ihre Rechnung finden Sie in der Transaktionsdetailansicht als **Deskriptor.**
 
-Sobald die Bestellung fertig ist, kann die Transaktion **gebucht** werden, woraufhin die Zahlung erfolgt und die Bestellung an den Konsumenten versandt werden kann.
+Sobald die Bestellung fertig ist, kann die Transaktion gebucht werden, woraufhin die Zahlung erfolgt und die Bestellung an den Konsumenten versandt werden kann.
 
 ## Zusätzliche Funktionen
 ### Rechnungs-/Lieferadresse muss identisch sein

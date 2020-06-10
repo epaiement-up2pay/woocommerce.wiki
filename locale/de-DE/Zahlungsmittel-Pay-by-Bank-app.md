@@ -1,12 +1,12 @@
-Mit der Pay by Bank app von Mastercard wird die mobile Geldüberweisung noch einfacher und bequemer. Konsumenten können Zahlungen ohne Eingabe von Zahlungsdaten und Passwort über die App ihrer Bank durchführen.
+Mit Pay by Bank app von Mastercard wird die mobile Geldüberweisung noch einfacher und bequemer. Konsumenten können Zahlungen ohne Eingabe von Zahlungsdaten und Passwort über die App ihrer Bank durchführen.
 
-Die Pay by Bank app ist derzeit *nur in Großbritannien* verfügbar und kann über die Pingit-App von Barclays verwendet werden; weitere Banken werden folgen.
+Pay by Bank app ist derzeit *nur in Großbritannien* verfügbar und kann über die Pingit-App von Barclays verwendet werden; weitere Banken werden folgen.
 
 # Konfiguration von Pay by Bank app
 1. Wählen Sie **WooCommerce/Einstellungen.**
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole Pay by Bank app.**
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Pay by Bank app** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu Pay by Bank app zu öffnen.
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Pay by Bank app** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen.
 
 ## Zahlungsaktion
 Transaktionen mit Pay by Bank app erlauben nur die Zahlungsaktion **Direktbuchung,** welche den Transaktionstyp **debit** für Pay by bank app auslöst.  

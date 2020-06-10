@@ -5,23 +5,23 @@ Die Kreditkarte ist eines der beliebtesten Zahlungsmittel weltweit. Sie ermögli
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole Kreditkarte.**</br>
   [![Kreditkarten-Konfiguration](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Kreditkarte** oder auf die Schaltfläche **Einrichten** (rechts), um die Kreditkarten-Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Kreditkarte** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
 [![Kreditkarten-Konfiguration](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
 
-## Nicht-3-D-Secure- und 3-D-Secure-Limits
-Abhängig vom Bestellwert können Sie, falls gewünscht, Zahlungsrisiken reduzieren und den Zahlungsprozess einfach halten. Die Extension ermöglicht daher die Konfiguration von Nicht-3-D-Secure- und 3-D-Secure-Limits.
+## Limits mit/ohne 3D Secure
+Abhängig vom Bestellwert können Sie, falls gewünscht, Zahlungsrisiken reduzieren und den Zahlungsprozess einfach halten. Die Extension ermöglicht daher die Konfiguration von Limits mit/ohne 3D Secure.
 
 Die Limiteinstellungen müssen mit den in Ihrem Kreditkartenvertrag definierten Limiteinstellungen übereinstimmen. Die Einstellungen für Kreditkartenverträge dürfen nicht durch Einstellungen in der Extension außer Kraft gesetzt werden.   
 
 Die folgenden sechs Beispiele helfen Ihnen, die Limits entsprechend dem Bestellwert festzulegen:
 [![3D Limits](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png)
 
-### 3-D Secure nur über 3-D Secure MAID
+### 3D Secure nur über 3D Secure MAID
 
-Sie können 3-D Secure auch für alle Zahlungen nutzen, indem Sie nur Ihre **3-D Secure MAID** und den **3-D Secure Secret Key** eingeben. Die Felder **MAID** und **Secret Key** bleiben leer.
-[![Konfiguration für 3-D Secure](img/thumbs/Credit_Agricole_Credit_Card_Configuration_2_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_2.png)
+Sie können 3D Secure auch für alle Zahlungen nutzen, indem Sie nur Ihre **3D Secure MAID** und den **3D Secure Secret Key** eingeben. Die Felder **MAID** und **Secret Key** bleiben leer.
+[![Konfiguration für 3D Secure](img/thumbs/Credit_Agricole_Credit_Card_Configuration_2_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_2.png)
 
-In diesem Fall werden die gesetzten 3-D-Secure-Limits nicht berücksichtigt und alle Zahlungen werden mit 3-D Secure abgewickelt.
+In diesem Fall werden die gesetzten 3D-Secure-Limits nicht berücksichtigt und alle Zahlungen werden mit 3D Secure abgewickelt.
 
 ## Zahlungsaktion
 Eine Kreditkartenzahlung kann mit zwei verschiedenen Zahlungsaktionen durchgeführt werden:  

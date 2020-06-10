@@ -1,5 +1,5 @@
 ## Configuration requise
-Installer/activer votre serveur Web:
+Installer/activer votre serveur Web :
 
 * Serveur Web (par ex. Apache)
 * PHP 5.6+
@@ -7,7 +7,7 @@ Installer/activer votre serveur Web:
 * Wordpress
 * WooCommerce
 
-Installez les bibliothèques/modules PHP suivants:
+Installez les bibliothèques/modules PHP suivants :
 
 * simplexml
 * cURL
@@ -24,7 +24,7 @@ Installez les bibliothèques/modules PHP suivants:
   1. Pour télécharger l’extension, allez sur [Versions](https://github.com/epaiement-up2pay/woocommerce/releases) et téléchargez le plus récent fichier
   ``woocommerce-credit-agricole-ee.zip``.
 
-  2. Cliquez dans votre interface admin WordPress sur **Plug-ins/Ajouter un nouveau/Télécharger le plug-in:**
+  2. Cliquez dans votre interface admin WordPress sur **Plug-ins/Ajouter un nouveau/Télécharger le plug-in :**
     ![Installer l’extension](img/Credit_Agricole_Installation_1_V2.png)
 
   3. Sélectionnez le fichier ``woocommerce-credit-agricole-ee.zip`` que vous avez téléchargé et cliquez sur **Installer maintenant.**</br>

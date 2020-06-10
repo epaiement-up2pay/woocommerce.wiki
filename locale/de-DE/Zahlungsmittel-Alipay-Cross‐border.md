@@ -5,7 +5,7 @@ Alipay Cross-border ist eines der beliebtesten Wallet-Systeme in China. Es erlei
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole Alipay Cross-border.**</br>
   [![Alipay Cross-border Konfiguration](img/thumbs/Credit_Agricole_Alipay_option_small.png)](img/Credit_Agricole_Alipay_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Alipay Cross-border** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu Alipay Cross-border zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Alipay Cross-border** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
   [![Alipay Cross-border Konfiguration](img/thumbs/Credit_Agricole_Alipay_Cross-border.png)](img/Credit_Agricole_Alipay_Configuration.png)
 
 ## Zahlungsaktion

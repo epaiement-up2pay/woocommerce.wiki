@@ -5,7 +5,7 @@ iDEAL is a popular e-commerce payment method in the Netherlands. Consumers can m
 2. Click the **Payments** tab.
 3. Scroll down to **Crédit Agricole iDEAL.**</br>
   [![iDEAL Configuration](img/thumbs/Credit_Agricole_iDEAL_option_700px.png)](img/Credit_Agricole_iDEAL_option.png)
-4. Click either **Crédit Agricole iDEAL** or the **Set up** button (on the right) to open the iDEAL configuration page:</br>
+4. Click either **Crédit Agricole iDEAL** or the **Set up** button (on the right) to open the configuration page:</br>
   [![iDEAL Configuration](img/thumbs/Credit_Agricole_iDEAL_Configuration_700px.png)](img/Credit_Agricole_iDEAL_Configuration_new.png)
 
 ## Payment Action
@@ -39,7 +39,7 @@ Click a **Transaction ID** to open the transaction detail view. It shows all ava
 
 iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded, and the corresponding order in WooCommerce order management will be updated to status **Refunded.**
 ***
 
 Please be aware that stock management is not included in the post-processing operations triggered in the Crédit Agricole extension but only in WooCommerce order management.

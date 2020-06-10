@@ -4,11 +4,11 @@ Cette extension respecte les règles classiques de WooCommerce. Créez une sauve
 
 ## Désinstaller l’extension
 
-1. Accédez à **Plug-ins/Plug-ins installés** et cliquez sur **Désactiver:**
+1. Accédez à **Plug-ins/Plug-ins installés** et cliquez sur **Désactiver :**
 
   ![Désactivez le plug-in](img/Credit_Agricole_Uninstallation_1_V2.png)
 
-2. Après désactivation, supprimez l’extension en cliquant sur **Supprimer:**
+2. Après désactivation, supprimez l’extension en cliquant sur **Supprimer :**
 
   ![Désactivez le plug-in](img/Credit_Agricole_Uninstallation_2_V2.png)
 

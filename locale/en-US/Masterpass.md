@@ -7,7 +7,7 @@ A Masterpass wallet works with all major credit, debit and prepaid cards, such a
 2. Click the **Payments** tab.
 3. Scroll down to **Crédit Agricole Masterpass.**</br>
   [![Masterpass Configuration](img/thumbs/Credit_Agricole_Masterpass_option_700px.png)](img/Credit_Agricole_Masterpass_option.png)
-4. Click either **Crédit Agricole Masterpass** or the **Set up** button (on the right) to open the Masterpass configuration page:</br>
+4. Click either **Crédit Agricole Masterpass** or the **Set up** button (on the right) to open the configuration page:</br>
 [![Masterpass Configuration](img/thumbs/Credit_Agricole_Masterpass_Configuration_700px.png)](img/Credit_Agricole_Masterpass_Configuration_new.png)
 
 ## Payment Action

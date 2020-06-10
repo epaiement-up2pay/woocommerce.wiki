@@ -8,7 +8,7 @@
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole SEPA-Lastschrift.**</br>
 [![Liste der Zahlungen](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_1_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_1.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole SEPA-Lastschrift** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zur SEPA-Lastschrift zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole SEPA-Lastschrift** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
 [![SEPA-Konfiguration](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_config_2_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_config_2.png)
 
 ## Creditor ID
@@ -75,14 +75,14 @@ Abhängig von Ihren Einstellungen für die **Zahlungsaktion** stehen verschieden
 ## Zahlungsaktion Genehmigung
  **1. Buchung:** Löst den Transaktionstyp **debit** aus. Die Zahlung wird gebucht, und die entsprechende Bestellung in der WooCommerce-Auftragsverwaltung wird auf den Status **In Bearbeitung** aktualisiert.
 
- **2. Rückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
+ **2. Rückerstattung:** Löst den Transaktionstyp **credit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
 
- **3. Teilrückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](Rückerstattung-in-WooCommerce) beschrieben.
+ **3. Teilrückerstattung:** Löst den Transaktionstyp **credit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](Rückerstattung-in-WooCommerce) beschrieben.
 
 ## Zahlungsaktion Direktbuchung
- **1. Rückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
+ **1. Rückerstattung:** Löst den Transaktionstyp **credit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
 
- **2. Teilrückerstattung:** Löst den Transaktionstyp **sepacredit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](Rückerstattung-in-WooCommerce) beschrieben.
+ **2. Teilrückerstattung:** Löst den Transaktionstyp **credit** aus. Diese Folgeoperation kann in der WooCommerce-Auftragsverwaltung ausgelöst werden, wie in [Rückerstattungen in WooCommerce](Rückerstattung-in-WooCommerce) beschrieben.
 
 ***
 

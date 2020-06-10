@@ -18,7 +18,7 @@
   * [PayPal](PayPal)
   * [SEPA Credit Transfer](SEPA-Credit-Transfer)
   * [SEPA Direct Debit](SEPA-Direct-Debit)
-  * [Sofort.](Sofort.)
+  * [Sofort.](Sofort.) 
 * [WooCommerce Refund Workflow](WooCommerce-Refund-Workflow)
 * [Testing](Testing)
 * [Going Live](Going-Live)

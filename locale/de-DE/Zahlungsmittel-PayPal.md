@@ -5,7 +5,7 @@ PayPal ist ein globales E-Commerce-Unternehmen, das Internet-Zahlungen und Geldt
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole PayPal.**</br>
 [![Liste der Zahlungen](img/thumbs/Credit_Agricole_PayPal_option_700px.png)](img/Credit_Agricole_PayPal_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole PayPal** oder auf die Schaltfläche **Einrichten** (rechts), um die PayPal-Konfigurationsseite zu öffnen:  
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole PayPal** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:  
 [![PayPal-Konfiguration](img/thumbs/Credit_Agricole_PayPal_700px.png)](img/Credit_Agricole_PayPal.png)
 
 ## Zahlungsaktion

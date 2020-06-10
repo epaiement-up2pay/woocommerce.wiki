@@ -1,30 +1,30 @@
 ## Configurer un mode de paiement
 Pour accéder à la page de configuration d’un mode de paiement spécifique, sélectionnez  
-**WooCommerce/Paramètres/Paiements** et sélectionnez le mode de paiement Crédit Agricole que vous souhaitez configurer (par ex. iDEAL Crédit Agricole):
+**WooCommerce/Paramètres/Paiements** et sélectionnez le mode de paiement Crédit Agricole que vous souhaitez configurer (par ex. iDEAL) :
 
 ![Configurer un mode de paiement](img/Credit_Agricole_Configuration_V2.png)
 
 ### Options de configuration minimale
-* **Activer/Désactiver:**  
+* **Activer/Désactiver :**  
 Cochez cette case pour activer ce mode de paiement pour vos consommateurs.
 Si le statut est défini par la suite sur désactivé, vous pouvez toujours effectuer des traitements ultérieurs pour toutes les transactions effectuées sous le statut activé.
-* **Désignation:**  
+* **Désignation :**  
 Désignation du mode de paiement affiché durant la finalisation de la commande.
-* **Identifiant de compte marchand (MAID):**  
+* **Identifiant de compte marchand (MAID) :**  
 Entrez le **MAID** indiqué dans votre contrat Crédit Agricole. Vous recevez un **MAID** unique pour chaque mode de paiement.
-* **Secret Key:**  
-Entrez la **Secret Key** indiquée dans votre contrat Crédit Agricole. Vous recevez une **Secret Key** unique pour chaque mode de paiement.
-* **Informations d’identification (nom d’utilisateur, mot de passe)** pour la connexion au serveur Crédit Agricole (passerelle de paiement Crédit Agricole):  
+* **Clé de cryptage (Secret Key) :**  
+Entrez la **clé de cryptage** indiquée dans votre contrat Crédit Agricole. Vous recevez une **clé de cryptage** unique pour chaque mode de paiement.
+* **Informations d’identification (nom d’utilisateur, mot de passe)** pour la connexion au serveur Crédit Agricole (passerelle de paiement Crédit Agricole) :  
   * Vous recevrez vos identifiants après avoir conclu un contrat avec Crédit Agricole pour l’[activation](Activation).  
   * Cliquez [ici](Test) pour tester les informations d’identification.
 
 ### Autorisation et Achat
-Deux actions de paiement sont généralement disponibles:
+Deux actions de paiement sont généralement disponibles :
 
-* **Autorisation:** Uniquement le montant sera autorisé. Vous devez le capturer manuellement par la suite.
-* **Achat:** Le montant sera déposé immédiatement et automatiquement.
+* **Autorisation :** Uniquement le montant sera autorisé. Vous devez le capturer manuellement par la suite.
+* **Achat :** Le montant sera déposé immédiatement et automatiquement.
 
-Selon le mode de paiement, vous pouvez exécuter soit:
+Selon le mode de paiement, vous pouvez exécuter soit :
 
 * **Autorisation** et **Achat** ou
 uniquement
@@ -36,9 +36,9 @@ Allez sur la page de configuration du mode de paiement en question pour une conf
 
 ### Logos du mode de paiement
 
-L’extension WooCommerce Crédit Agricole est équipée d'images par défaut des logos/icônes du mode de paiement. Vous pouvez les remplacer par vos propres images de mode de paiement:
+L’extension WooCommerce Crédit Agricole est équipée d'images par défaut des logos/icônes du mode de paiement. Vous pouvez les remplacer par vos propres images de mode de paiement :
 
-1. **Exigence:** L’extension WooCommerce Crédit Agricole doit être [installée](Instructions-d'installation) sur votre serveur.
+1. **Exigence :** L’extension WooCommerce Crédit Agricole doit être [installée](Instructions-d'installation) sur votre serveur.
 2. Sur votre serveur, allez à ``credit-agricole-woocommerce-extension``/``assets``/``images``.
 3. Remplacez les logos/icônes qui s'y trouvent par les vôtres.
    - Utilisez les mêmes noms que pour les images par défaut.

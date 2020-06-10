@@ -8,7 +8,7 @@ Die SEPA-Überweisung muss korrekt eingerichtet sein, damit Sie Rückerstattunge
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
 3. Scrollen Sie nach unten bis **Crédit Agricole SEPA-Überweisung.**</br>
 [![Liste der Zahlungen](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_1_700px.png)](img/Credit_Agricole_SEPA_Credit_Transfer_1.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole SEPA-Überweisung** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zur SEPA-Überweisung zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole SEPA-Überweisung** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
 [![Konfiguration SEPA-Überweisung](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_config_700px.png)](img/Credit_Agricole_SEPA_Credit_Transfer_config_2.png)
 
 Die SEPA-Überweisung dient der Rückerstattung für die Zahlungsmittel [iDEAL](Zahlungsmittel-iDEAL), [SEPA-Lastschrift](Zahlungsmittel-SEPA‐Lastschrift) und [Sofort](Zahlungsmittel-Sofort.), d. h. der Rückerstattung an den Konsumenten, wenn die gelieferten Waren fehlerhaft sind oder nicht den Erwartungen der Konsumenten entsprechen.
@@ -25,7 +25,7 @@ Die folgenden Felder sind *Pflichtfelder*:
 
 # Unterstützte Folgeoperationen
 
-**Rückerstattung** löst den Transaktionstyp **sepacredit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
+**Rückerstattung** löst den Transaktionstyp **credit** aus. Die Zahlung/Rechnung wird rückerstattet, und die entsprechende Bestellung wird in der Auftragsverwaltung von WooCommerce auf den Status **Rückerstattet** aktualisiert.
 
 Die Zahlungsaktion **Rückerstattung** kann auch für einen Teilbetrag der abgeschlossenen Zahlung durchgeführt werden, bis der Gesamtbetrag aufgebraucht ist.
 

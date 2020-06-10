@@ -5,7 +5,7 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 2. Click the **Payments** tab.
 3. Scroll down to **Crédit Agricole Guaranteed Invoice by Crédit Agricole.**</br>
   [![Guaranteed Invoice by Crédit Agricole Configuration](img/thumbs/Credit_Agricole_Guaranteed_Invoice_option_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_option.png)
-4. Click either **Crédit Agricole Guaranteed Invoice by Crédit Agricole** or the **Set up** button (on the right) to open the Guaranteed Invoice by Crédit Agricole configuration page:</br>
+4. Click either **Crédit Agricole Guaranteed Invoice by Crédit Agricole** or the **Set up** button (on the right) to open the configuration page:</br>
   [![Guaranteed Invoice by Crédit Agricole Configuration](img/thumbs/Credit_Agricole_Guaranteed_Invoice_Configuration_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_Configuration.png)
 
 ## Payment Action
@@ -13,7 +13,7 @@ Guaranteed Invoice by Crédit Agricole transactions allow only the payment actio
 
 After authorization by the consumer, the order can be prepared for shipping. The required payment reference for your invoice can be found in the transaction detail view as **Descriptor.**
 
-Once the order is ready, the transaction can be **captured,** after which the payment will take place and the order can be shipped to the consumer.
+Once the order is ready, the transaction can be captured, after which the payment will take place and the order can be shipped to the consumer.
 
 ## Additional Features
 ### Billing/Shipping Address Must Be Identical

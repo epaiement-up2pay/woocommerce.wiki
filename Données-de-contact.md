@@ -7,6 +7,6 @@ Si vous êtes intéressés par les solutions que nous proposons ou si vous avez 
 
 - Siège social : 12, Place des États-Unis (92127) MONTROUGE, France
 - Équipe support
-  - E-mail: support-epaiement@up2pay.fr
+  - E-mail : support-epaiement@up2pay.fr
 
 Notre équipe se tient volontiers à votre disposition du lundi au vendredi de 9h00 à 17h00 (HNEC/HEEC).

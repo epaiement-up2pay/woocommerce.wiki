@@ -1,1 +1,1 @@
-<sup>&copy; 2019 [Crédit Agricole](https://www.ca-moncommerce.com/) - [Terms of Use](Terms-of-Use) - [Legal Notice](Legal-Notice) - [Crédit Agricole Shop Extensions](Crédit-Agricole-Shop-Extensions-General-Information)</sup>
+<sup>&copy; 2020 [Crédit Agricole](https://www.ca-moncommerce.com/) - [Terms of Use](Terms-of-Use) - [Legal Notice](Legal-Notice) - [Crédit Agricole Shop Extensions](Crédit-Agricole-Shop-Extensions-General-Information)</sup>

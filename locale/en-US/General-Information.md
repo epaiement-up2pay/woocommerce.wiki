@@ -53,6 +53,12 @@ You can test all listed payment methods for free.
 - Japanese
 - Korean
 
+## Crédit Agricole Payment Page v2 Integration
+
+The Crédit Agricole WooCommerce Extension offers seamless integration with the [Crédit Agricole Payment Page v2](https://doc.wirecard.com/PaymentPageSolutions.html#PPv2).
+
+Crédit Agricole Payment Page v2 is an online checkout solution which combines a highly customizable user interface with safe and smooth payment processing. It allows you to modify the design and feel of your payment page, thus enhancing the user experience for your consumers.
+
 ## Additional Payment Methods
 
 Add more payment methods with the [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Crédit Agricole REST API](https://doc.wirecard.com).
