@@ -1,4 +1,4 @@
-[English](General-Information) | Français | [Deutsch](Startseite) 
+Français | [English](General-Information) | [Deutsch](Startseite) 
 
 <a href="https://www.credit-agricole.fr" target="_blank">
 <img src="img/Credit_Agricole_logo_rgb_200px.png" width="200" alt="Crédit Agricole" link="www.credit-agricole.fr">
