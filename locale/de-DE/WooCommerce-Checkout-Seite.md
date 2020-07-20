@@ -9,7 +9,7 @@ Standardmäßig werden auf der WooCommerce Checkout-Seite die folgenden Eingabef
 4. Gewähltes [Zahlungsmittel](Startseite#unterstützte-zahlungsmittel)
 5. Datenschutzerklärung
 
-[![Checkout-Seite](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.png)](img/Credit_Agricole_Checkout_Page_ed.jpg)
+[![Checkout-Seite](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.jpg)](img/Credit_Agricole_Checkout_Page_ed.jpg)
 
 
 ### Rechnungsdetails

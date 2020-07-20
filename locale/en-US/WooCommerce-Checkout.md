@@ -10,7 +10,7 @@ By default, the WooCommerce checkout page displays the following input fields / 
 4. Selected [payment method](https://github.com/epaiement-up2pay/woocommerce/wiki#supported-payment-methods)
 5. Privacy policy notice
 
-[![Checkout Page](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.png)](img/Credit_Agricole_Checkout_Page_ed.jpg)
+[![Checkout Page](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.jpg)](img/Credit_Agricole_Checkout_Page_ed.jpg)
 
 
 ### Billing Details
