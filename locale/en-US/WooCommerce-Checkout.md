@@ -10,7 +10,7 @@ By default, the WooCommerce checkout page displays the following input fields / 
 4. Selected [payment method](https://github.com/epaiement-up2pay/woocommerce/wiki#supported-payment-methods)
 5. Privacy policy notice
 
-[![Checkout Page](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.png)](img/Credit_Agricole_Checkout_Page_ed.png)
+[![Checkout Page](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.png)](img/Credit_Agricole_Checkout_Page_ed.jpg)
 
 
 ### Billing Details
@@ -34,7 +34,7 @@ You can change the cardinality (i.e. required/optional/hidden) of _Company name 
 1. Select **Appearance** in your WordPress admin interface.
 2. Navigate to **Customize/WooCommerce/Checkout.**
 3. Select the desired value from the drop-down list: </br>
-[![Field Customization](img/thumbs/Credit_Agricole_Customize_Cardinality_Fields_ed_scal_2.png)](img/Credit_Agricole_Customize_Cardinality_Fields_ed_2.png)
+[![Field Customization](img/thumbs/Credit_Agricole_Cusotmize_Cardinality_Fields_ed_scal_2.png)](img/Credit_Agricole_Customize_Cardinality_Fields_ed_2.png)
 
 4. Click **Publish** to save the changes.    
 
