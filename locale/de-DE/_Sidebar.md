@@ -19,6 +19,7 @@
   * [SEPA-Überweisung](Zahlungsmittel-SEPA‐Überweisung)
   * [SEPA-Lastschrift](Zahlungsmittel-SEPA‐Lastschrift)
   * [Sofort.](Zahlungsmittel-Sofort.)
+* [WooCommerce Checkout Seite](WooCommerce-Checkout-Seite)
 * [Rückerstattungen in WooCommerce](Rückerstattung-in-WooCommerce)
 * [Testen](Testen)
 * [Produktivbetrieb](Produktivbetrieb)
