@@ -3,9 +3,9 @@ eps-Überweisung (electronic payment standard) est l’un des modes de paiement 
 # Configuration eps-Überweisung
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **eps-Überweisung.**
+3. Défilez jusqu’à **eps-Überweisung.**<br/>
   [![Configuration eps](img/thumbs/Credit_Agricole_eps_config_700px.png)](img/Credit_Agricole_eps_config.png)
-4. Cliquez sur **eps-Überweisung** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :
+4. Cliquez sur **eps-Überweisung** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>
   [![Configuration eps](img/thumbs/Credit_Agricole_eps_config_2_700px.png)](img/Credit_Agricole_eps_config_2.png)
 
 ## Action de paiement

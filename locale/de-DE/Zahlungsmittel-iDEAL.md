@@ -3,9 +3,9 @@ iDEAL ist ein beliebtes Zahlungsmittel im E-Commerce in den Niederlanden. Die Ko
 # iDEAL-Konfiguration
 1. Wählen Sie **WooCommerce/Einstellungen.**
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
-3. Scrollen Sie nach unten bis **Crédit Agricole iDEAL.**</br>
+3. Scrollen Sie nach unten bis **iDEAL.**</br>
   [![iDEAL-Konfiguration](img/thumbs/Credit_Agricole_iDEAL_option_700px.png)](img/Credit_Agricole_iDEAL_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole iDEAL** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **iDEAL** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
   [![iDEAL-Konfiguration](img/thumbs/Credit_Agricole_iDEAL_Configuration_700px.png)](img/Credit_Agricole_iDEAL_Configuration_new.png)
 
 ## Zahlungsaktion
@@ -31,10 +31,10 @@ Wenn diese Funktion **Aktiviert** ist, werden zusätzliche Daten zum Schutz vor 
 
 # Unterstützte Folgeoperationen
 
-Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:
+Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:
+Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:<br/>
 ![Transaktion Crédit Agricole Payment Gateway](img/Credit_Agricole_PPO_iDEAL.png)
 
 iDEAL unterstützt die Folgeoperation **Rückerstattung** per SEPA-Überweisung. Weitere Informationen zur Aktivierung und Konfiguration von Rückerstattungen für iDEAL finden Sie auf der Seite [SEPA-Überweisung.](Zahlungsmittel-SEPA‐Überweisung)

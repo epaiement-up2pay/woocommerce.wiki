@@ -1,19 +1,19 @@
-Credit Card is one of the most popular payment methods worldwide. It allows the consumer (aka cardholder) to buy goods and services using a (virtual) credit card.
+Credit and debit cards are one of the most popular payment methods worldwide. They allow the consumer (aka cardholder) to buy goods and services using a (virtual) card.
 
-# Credit Card Configuration
+# Card Payments Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole Credit Card.**</br>
-  [![Credit Card Configuration](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
-4. Click either **Crédit Agricole Credit Card** or the **Set up** button (on the right) to open the configuration page:</br>
-  [![Credit Card Configuration](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
+3. Scroll down to **Card Payments.**</br>
+  [![Card Payments Configuration](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
+4. Click either **Card Payments** or the **Set up** button (on the right) to open the configuration page:</br>
+  [![Card Payments Configuration](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
 
 ## Non 3D Secure and 3D Secure Limits
-Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring Non 3D Secure and 3D Secure limits.
+Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the extension allows configuring non 3D Secure and 3D Secure limits.
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by extension settings.   
 
-The following six examples assist you in setting the limits according to the order value:
+The following six examples assist you in setting the limits according to the order value: <br/>
 [![3D Limits](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png)
 
 ### 3D Secure Only via 3D Secure MAID
@@ -24,36 +24,36 @@ You can also require 3D Secure for all payments by entering only your **3D Secur
 In this case, the 3D Secure limits set are not considered, and all payments are processed with 3D Secure.
 
 ## Payment Action
-Credit Card payment can be performed using two different payment actions:  
+Card Payments can be performed using two different payment actions:  
 
 **1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer, and therefore only reserved. For debit, you have to confirm/capture the amount manually.
-  * This payment action triggers the transaction type **authorization** for payment method Credit Card.
+  * This payment action triggers the transaction type **authorization** for payment method Card Payments.
   * The order created in WooCommerce order management will be labeled as **Authorized.**
 
 **2. Purchase:** Set payment action to **Purchase** to invoice payments of orders automatically.
-  * This payment action triggers the transaction type **purchase** for payment method Credit Card.
+  * This payment action triggers the transaction type **purchase** for payment method Card Payments.
   * The order created in WooCommerce order management will be labeled as **Processing.**
 
 ## Challenge Indicator
-Use this feature to set your preference whether or not each credit card transaction should be subject to [**S**trong **C**ustomer **A**uthentication (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
+Use this feature to set your preference whether or not each card transaction should be subject to [**S**trong **C**ustomer **A**uthentication (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
 
-> _The [**P**ayment **S**ervices **D**irective 2 (PSD2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) aims to reduce fraud in the European e-commerce sector. It makes SCA mandatory for consumer-initiated online payments._
+> _The [**P**ayment **S**ervices **D**irective 2 (PSD 2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) aims to reduce fraud in the European e-commerce sector. It makes SCA mandatory for consumer-initiated online payments._
 
 Available options:
 
 * **No preference** (default).
-* **No challenge requested:** Select this option if you do not want to request SCA for each credit card transaction. Selecting this option may lead to a higher conversion rate, but could also increase the probability of fraud.
+* **No challenge requested:** Select this option if you do not want to request SCA for each card transaction. Selecting this option may lead to a higher conversion rate, but could also increase the probability of fraud.
 
   > _No shift of liability takes place._
 
-* **Challenge requested:** Select this option to request SCA for each credit card transaction. Selecting this option may help to reduce fraud, but could also lead to a lower conversion rate.
+* **Challenge requested:** Select this option to request SCA for each card transaction. Selecting this option may help to reduce fraud, but could also lead to a lower conversion rate.
 
 ## Descriptor
-The descriptor is the text representing an order on the consumer's bank statement issued by their credit card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  
+The descriptor is the text representing an order on the consumer's bank statement issued by their card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  
 
 * If the descriptor is **Disabled,** the issuer/acquirer generates a default entry for each purchase.
 
-* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.</br>
+* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.<br/>
 To modify the descriptor, use the method ``create_descriptor`` in the file ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
 
   **Data and Structure:**  
@@ -80,25 +80,23 @@ If this feature is **Enabled,** additional data will be sent for the purpose of 
 *Note: The additional information includes the descriptor even if the descriptor option is set to* **Disabled.**
 
 ## One-Click Checkout
+The Crédit Agricole WooCommerce Extension supports *recurring payments,* which allow consumers to check out without having to reenter their card details.
+
+### Enable One-Click Checkout
+If this feature is **Enabled,** consumers will be asked to save their card details for later use (recurring payments, one-click checkout):
+
 [![One-Click Checkout](img/thumbs/Credit_Agricole_Credit_Card_Configuration_3_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_3.png)
 
-Credit Card payments with the Crédit Agricole extension support *recurring payments,* which allow consumers to check out without having to re-enter their credit card details.
-
-### Enable One-Click-Checkout
-
-If this feature is **Enabled,** consumers will be asked to save their credit card details for later use (recurring payments, one-click checkout).
-
-Credit Card will be listed as one of the available payment methods the next time the consumer proceeds to the checkout. Credit card details do not have to be modified and can be deleted at any time.
+**Card Payments** will be listed as one of the available payment methods the next time the consumer proceeds to the checkout. Card details do not have to be modified and can be deleted at any time.
 
 # Supported Post-Processing Operations
-
 To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table which lists all successful transactions:
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.: <br/>
 ![Crédit Agricole Payment Gateway Transaction](img/Credit_Agricole_PPO_Credit_Card.png)
 
-Depending on your **Payment Action** settings, there are different post-processing operation workflows for Credit Card:
+Depending on your **Payment Action** settings, there are different post-processing operation workflows for Card Payments:
 
 ## Payment Action Authorization
  **1. Cancel:** Triggers transaction type **void-authorization.** The payment will be canceled/voided, and the corresponding order in WooCommerce order management will be updated to status **Canceled.**

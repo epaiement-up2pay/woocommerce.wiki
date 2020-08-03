@@ -4,10 +4,10 @@ This extension follows the standard WooCommerce rules. Create a full backup of y
 
 ## Uninstalling the Extension
 
-1. Navigate to **Plugins/Installed Plugins** and click **Deactivate:**
+1. Navigate to **Plugins/Installed Plugins** and click **Deactivate:**<br/>
   ![DeactivatePlugin](img/Credit_Agricole_Uninstallation_1_V2.png)
 
-2. After deactivation, delete the extension by clicking **Delete:**
+2. After deactivation, delete the extension by clicking **Delete:**<br/>
   ![DeactivatePlugin](img/Credit_Agricole_Uninstallation_2_V2.png)
 
 When the deletion process has been completed, the Crédit Agricole WooCommerce Extension will no longer be displayed in the list of installed plugins.

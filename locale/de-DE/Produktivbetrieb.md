@@ -5,13 +5,13 @@ Um Ihre Zugangsdaten zu erhalten, müssen Sie einen Crédit Agricole-Vertrag abs
 
 ---
 
-Öffnen Sie die [zahlungsmittelspezifische Konfigurationsseite](Konfiguration).
+Öffnen Sie die [zahlungsmittelspezifische Konfigurationsseite](Konfiguration): </br>
 ![Produktivbetrieb](img/Credit_Agricole_Going_Live.png)
 
 * Geben Sie die **Merchant Account ID (MAID)** gemäß Ihrem Crédit Agricole-Vertrag ein.
 * Geben Sie den **Geheimschlüssel (Secret Key)** gemäß Ihrem Crédit Agricole-Vertrag ein.
-* (Bei Kreditkarten geben Sie die **3D Secure MAID** und den **3D Secure Secret Key** gemäß Ihrem Crédit Agricole-Vertrag ein.)
+* (Für Kartenzahlungen geben Sie die **3D Secure MAID** und den **3D Secure Secret Key** gemäß Ihrem Crédit Agricole-Vertrag ein.)
 * Geben Sie die **Crédit Agricole Server Adresse (URL)** gemäß Ihrem Crédit Agricole-Vertrag ein.
-* (Bei Kreditkarten geben Sie die **Crédit Agricole Payment Page v2 Adresse (WPP v2 URL)** gemäß Ihrem Crédit Agricole-Vertrag ein.)
+* (Für Kartenzahlungen geben Sie die **Crédit Agricole Payment Page v2 Adresse (WPP v2 URL)** gemäß Ihrem Crédit Agricole-Vertrag ein.)
 * Geben Sie den **Benutzernamen (Username)** gemäß Ihrem Crédit Agricole-Vertrag ein.
 * Geben Sie das **Passwort (Password)** gemäß Ihrem Crédit Agricole-Vertrag ein.

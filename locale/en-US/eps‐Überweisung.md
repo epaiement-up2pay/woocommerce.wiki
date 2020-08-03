@@ -3,9 +3,9 @@ eps-Überweisung (electronic payment standard) is one of the most popular e-comm
 # eps-Überweisung Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole eps-Überweisung:**
+3. Scroll down to **eps-Überweisung:**
 [![eps Configuration](img/thumbs/Credit_Agricole_eps_config_700px.png)](img/Credit_Agricole_eps_config.png)
-4. Click either **Crédit Agricole eps-Überweisung** or the **Set up** button (on the right) to open the configuration page:
+4. Click either **eps-Überweisung** or the **Set up** button (on the right) to open the configuration page:
 [![eps Configuration](img/thumbs/Credit_Agricole_eps_config_2_700px.png)](img/Credit_Agricole_eps_config_2.png)
 
 ## Payment Action

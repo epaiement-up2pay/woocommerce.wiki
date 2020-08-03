@@ -9,7 +9,7 @@ Standardmäßig werden auf der WooCommerce Checkout-Seite die folgenden Eingabef
 4. Gewähltes [Zahlungsmittel](Startseite#unterstützte-zahlungsmittel)
 5. Datenschutzerklärung
 
-[![Checkout-Seite](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.jpg)](img/Credit_Agricole_Checkout_Page_ed.jpg)
+[![Checkout-Seite](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.png)](img/Credit_Agricole_Checkout_Page_ed.png)
 
 
 ### Rechnungsdetails
@@ -33,7 +33,7 @@ Sie können die Kardinalität (d. h. erforderlich/optional/verborgen) der Felder
 1. Wählen Sie **Design** in Ihrer WordPress-Admin-Oberfläche.
 2. Gehen Sie zu **Personalisieren/WooCommerce/Checkout.**
 3. Wählen Sie den gewünschten Wert aus der Drop-Down-Liste: <br/>
-   [![Personalisierung der Felder](img/thumbs/Credit_Agricole_Cusotmize_Cardinality_Fields_ed_scal_2.png)](img/Credit_Agricole_Customize_Cardinality_Fields_ed_2.png)
+   [![Personalisierung der Felder](img/thumbs/Credit_Agricole_Customize_Cardinality_Fields_ed_scal_2.png)](img/Credit_Agricole_Customize_Cardinality_Fields_ed_2.png)
 
 4. Klicken Sie auf **Veröffentlichen,** um die Änderungen zu speichern.    
 

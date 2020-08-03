@@ -1,6 +1,6 @@
 ## Konfigurieren eines Zahlungsmittels
 Um auf die zahlungsmittelspezifische Konfigurationsseite zuzugreifen, wählen Sie  
-**WooCommerce/Einstellungen/Zahlungen** und wählen Sie das Crédit Agricole-Zahlungsmittel (z. B. Crédit Agricole iDEAL), das Sie konfigurieren möchten:
+**WooCommerce/Einstellungen/Zahlungen** und wählen Sie das Crédit Agricole-Zahlungsmittel (z. B. iDEAL), das Sie konfigurieren möchten:
 ![Konfiguration eines Zahlungsmittels](img/Credit_Agricole_Configuration_V2.png)
 
 ### Minimale Konfigurationsoptionen
@@ -42,5 +42,5 @@ In der Crédit Agricole WooCommerce Extension sind für alle verfügbaren Zahlun
 	- Erforderliches Bildformat: ``.png``
 	- Die Default-Logos/-Icons finden Sie im [Crédit Agricole WooCommerce Extension Repository](https://github.com/epaiement-up2pay/woocommerce/tree/master/credit-agricole-woocommerce-extension/assets/images).
 
-> _Wenn Sie die Crédit Agricole WooCommerce Extension updaten, werden Ihre eigenen Bilder mit den aktuellen Default-Logos/-Icons überschrieben._ </br>
+> _Wenn Sie die Crédit Agricole WooCommerce Extension updaten, werden Ihre eigenen Bilder mit den aktuellen Default-Logos/-Icons überschrieben._ <br/>
 > _Nach einem Update müssen Sie diese erneut ändern._

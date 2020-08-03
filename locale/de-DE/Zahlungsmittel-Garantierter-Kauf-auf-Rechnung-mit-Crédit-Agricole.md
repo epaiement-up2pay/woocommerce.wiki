@@ -3,9 +3,9 @@ Garantierter Kauf auf Rechnung ermöglicht es dem Konsumenten, nach Erhalt der W
 # Konfiguration von Garantierter Kauf auf Rechnung mit Crédit Agricole
 1. Wählen Sie **WooCommerce/Einstellungen.**
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
-3. Scrollen Sie nach unten bis **Crédit Agricole Garantierter Kauf auf Rechnung mit Crédit Agricole.**</br>
+3. Scrollen Sie nach unten bis **Garantierter Kauf auf Rechnung mit Crédit Agricole.**</br>
   [![Konfiguration von Garantierter Kauf auf Rechnung mit Crédit Agricole](img/thumbs/Credit_Agricole_Guaranteed_Invoice_option_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Garantierter Kauf auf Rechnung mit Crédit Agricole** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Garantierter Kauf auf Rechnung mit Crédit Agricole** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
   [![Konfiguration von Garantierter Kauf auf Rechnung mit Crédit Agricole](img/thumbs/Credit_Agricole_Guaranteed_Invoice_Configuration_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_Configuration.png)
 
 ## Zahlungsaktion
@@ -53,10 +53,10 @@ Wenn diese Funktion **Aktiviert** ist, werden zusätzliche Daten zum Schutz vor 
 
 # Unterstützte Folgeoperationen
 
-Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:
+Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:
+Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:<br/>
 ![Transaktion Crédit Agricole Payment Gateway](img/Credit_Agricole_PPO_Guaranteed_Invoice.png)
 
 Nach erfolgreicher Genehmigung sind folgende Folgeoperationen möglich:

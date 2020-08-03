@@ -11,9 +11,9 @@ The decision whether a merchant should wait for the payment, or deliver goods/se
 # Payment On Invoice / Payment In Advance Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole Payment On Invoice / Payment In Advance.**
+3. Scroll down to **Payment On Invoice / Payment In Advance.**
 [![Payment OI IA Configuration](img/thumbs/Credit_Agricole_Payment_OI_IA_option_700px.png)](img/Credit_Agricole_Payment_OI_IA_option.png)
-4. Click either **Crédit Agricole Payment On Invoice / Payment In Advance** or the **Set up** button (on the right) to open the configuration page:</br>
+4. Click either **Payment On Invoice / Payment In Advance** or the **Set up** button (on the right) to open the configuration page:</br>
 [![Payment OI IA Configuration](img/thumbs/Credit_Agricole_Payment_OI_IA_Configuration_700px.png)](img/Credit_Agricole_Payment_OI_IA_Configuration.png)</br>
 
 Set the **Payment Type** to either
@@ -30,8 +30,8 @@ The descriptor is the text representing an order on the consumer's bank statemen
 
 * If the descriptor is **Disabled,** the consumer's bank generates a default entry for each purchase.
 
-* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.</br>
-  * To modify the descriptor, use the method ``create_descriptor`` in the file ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.</br>
+* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.<br/>
+  * To modify the descriptor, use the method ``create_descriptor`` in the file ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.<br/>
   * Max. length: 100 characters.
 
 Enable this feature to send the descriptor with each request/response.
@@ -43,10 +43,10 @@ If this feature is **Enabled,** additional data will be sent for the purpose of 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:
+To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Crédit Agricole Payment Gateway Transaction](img/Credit_Agricole_PPO_Payment_OI_IA.png)
 
 Payment On Invoice / Payment In Advance supports the post-processing operation **Cancel.**  

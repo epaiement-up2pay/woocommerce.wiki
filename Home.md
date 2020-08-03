@@ -8,7 +8,7 @@
 ***
 
 Quelles sont les extensions de boutique Crédit Agricole ? Pour en savoir plus, consultez notre page [Informations générales](Crédit-Agricole-Solution-e‐commerce).  
-Toutes les extensions de boutique Crédit Agricole sont gratuites ; assurez-vous d’avoir accepté les [Conditions d’utilisation de Crédit Agricole](Conditions-d’utilisation) et les [Mentions légales](Mentions-légales).
+Toutes les extensions de boutique Crédit Agricole sont gratuites ; assurez-vous d’avoir accepté les [Conditions d’utilisation de Crédit Agricole](Conditions-d’utilisation) et les [Mentions légales](Mentions-légales).<br/>
 
 <!--Start Exclusion--><!--Stop Exclusion-->
 
@@ -50,7 +50,13 @@ Tous les modes de paiement listés peuvent être testés gratuitement.
 - Japonais
 - Coréen
 
+## Intégration de Crédit Agricole Payment Page v2
+
+L’extension WooCommerce Crédit Agricole permet une parfaite intégration avec [Crédit Agricole Payment Page v2](https://doc.wirecard.com/PaymentPageSolutions.html#PPv2).
+
+Crédit Agricole Payment Page v2 est une solution de paiement en ligne qui associe une interface utilisateur hautement personnalisable et un traitement efficace des paiements. Elle vous permet de modifier l’aspect et la convivialité de votre page de paiement, ce qui améliore l’expérience utilisateur pour vos consommateurs.
+
 ## Modes de paiement supplémentaires
 
-Ajoutez d’autres modes de paiement avec le [Paiement SDK PHP Crédit Agricole](https://github.com/wirecard/paymentSDK-php) ou notre [REST API Crédit Agricole](https://doc.wirecard.com).</br>
+Ajoutez d’autres modes de paiement avec le [Paiement SDK PHP Crédit Agricole](https://github.com/wirecard/paymentSDK-php) ou notre [REST API Crédit Agricole](https://doc.wirecard.com).<br/>
 Souhaitez-vous apporter votre contribution ? Envoyez-nous directement ici une pull-request sur GitHub et nous vous contacterons.  

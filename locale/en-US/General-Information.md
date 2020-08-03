@@ -9,14 +9,14 @@
 ---
 
 What are Crédit Agricole Shop Extensions? Learn more on our [General Information](Crédit-Agricole-Shop-Extensions-General-Information) page.  
-All Crédit Agricole Shop Extensions are free of charge; please be sure to agree with the [Crédit Agricole Terms of Use](Terms-of-Use) and [Legal Notice](Legal-Notice).
+All Crédit Agricole Shop Extensions are free of charge; please be sure to agree with the [Crédit Agricole Terms of Use](Terms-of-Use) and [Legal Notice](Legal-Notice). <br/>
 
 <!--Start Exclusion--><!--Stop Exclusion-->
 
 ## Free Trial
 
 Test the Crédit Agricole WooCommerce Extension now - *no costs, no charges, no contract, no commitment.*  
-The extension is pre-configured with test data, so just install it and get started.  
+The extension is preconfigured with test data, so just install it and get started.  
 If you need any help, contact [Crédit Agricole Support](Contact-Information) for free.
 
 <!--Start Exclusion--><!--Stop Exclusion-->
@@ -25,7 +25,7 @@ If you need any help, contact [Crédit Agricole Support](Contact-Information) fo
 
 The Crédit Agricole WooCommerce Extension supports the following payment methods:
 
-* [Credit Card](Credit-Card)
+* [Card Payments](Card-Payments)
 * [Alipay Cross-border](Alipay-Cross‐border)
 * [eps‐Überweisung](eps‐Überweisung)
 * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)

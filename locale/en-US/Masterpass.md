@@ -1,13 +1,13 @@
-Masterpass is a free digital wallet service. It stores payment and delivery information so that consumers can make purchases without having to re-enter their shipping/billing address or credit card details.
+Masterpass is a free digital wallet service. It stores payment and delivery information so that consumers can make purchases without having to reenter their shipping/billing address or card details.
 
 A Masterpass wallet works with all major credit, debit and prepaid cards, such as Mastercard, Maestro, Diners Club International, Discover, Visa and American Express.
 
 # Masterpass Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole Masterpass.**</br>
+3. Scroll down to **Masterpass.**</br>
   [![Masterpass Configuration](img/thumbs/Credit_Agricole_Masterpass_option_700px.png)](img/Credit_Agricole_Masterpass_option.png)
-4. Click either **Crédit Agricole Masterpass** or the **Set up** button (on the right) to open the configuration page:</br>
+4. Click either **Masterpass** or the **Set up** button (on the right) to open the configuration page:</br>
 [![Masterpass Configuration](img/thumbs/Credit_Agricole_Masterpass_Configuration_700px.png)](img/Credit_Agricole_Masterpass_Configuration_new.png)
 
 ## Payment Action
@@ -24,11 +24,11 @@ Masterpass payments can be performed using two different payment actions:
   * The order created in WooCommerce order management will be labeled as **Processing.**
 
 ## Descriptor
-The descriptor is the text representing an order on the consumer's bank statement issued by their credit card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  
+The descriptor is the text representing an order on the consumer's bank statement issued by their card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  
 
 * If the descriptor is **Disabled,** the issuer/acquirer generates a default entry for each purchase.
 
-* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.</br>
+* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.<br/>
 To modify the descriptor, use the method ``create_descriptor`` in the file ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
 
   **Data and Structure:**
@@ -56,10 +56,10 @@ If this feature is **Enabled,** additional data will be sent for the purpose of 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:
+To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Crédit Agricole Payment Gateway Transaction](img/Credit_Agricole_PPO_Masterpass.png)
 
 Depending on your **Payment Action** settings, there are different options for Masterpass post-processing operation workflow:

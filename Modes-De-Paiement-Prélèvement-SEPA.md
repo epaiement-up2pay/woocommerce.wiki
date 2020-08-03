@@ -6,9 +6,9 @@ Avec le prélèvement SEPA Core, les créanciers peuvent encaisser des paiements
 
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Prélèvement SEPA.**</br>
+3. Défilez jusqu’à **Prélèvement SEPA.**<br/>
   [![Liste des paiements](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_1_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_1.png)
-4. Cliquez sur **Prélèvement SEPA** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :</br>
+4. Cliquez sur **Prélèvement SEPA** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>
   [![Configuration Prélèvement SEPA](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_config_2_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_config_2.png)
 
 ## Identifiant créancier
@@ -20,7 +20,8 @@ Pour obtenir l’identifiant créancier, les démarches à suivre varient selon 
 
 En Allemagne, le marchand doit faire une demande d’identifiant créancier auprès de la Banque fédérale d’Allemagne. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier, consultez ce site : [http://www.bundesbank.de](http://www.bundesbank.de/Navigation/EN/Tasks/Payment_systems/SEPA/Creditor_Identifier/creditor_identifier.html?docId=25848&notFirst=true).
 
-En Autriche, le marchand doit faire une demande d’identifiant créancier auprès de la Banque nationale d’Autriche. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier en Autriche, consultez ce site : [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
+En Autriche, le marchand doit faire une demande d’identifiant créancier auprès de la Banque nationale d’Autriche. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier en Autriche, consultez ce site : [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).<br/>
+
 [![Créancier SEPA](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_3_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_3.png)
 
 ## Action de paiement
@@ -39,7 +40,7 @@ Pour les paiements par prélèvement SEPA, une notification de prélèvement SEP
 Le descripteur est le texte décrivant une commande sur le relevé bancaire du consommateur émis par sa banque. Il fournit des informations sur le consommateur en reliant un achat dans votre boutique à un débit spécifique sur le compte du consommateur.  
 
 * Si le descripteur est **Désactivé,** le numéro de référence de la transaction est indiqué sur le relevé bancaire.
-* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.</br>
+* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.<br/>
   Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
   * Longueur max. du descripteur : 100 caractères.
 
@@ -55,10 +56,10 @@ Activez cette option pour afficher un champ de saisie du code BIC du consommateu
 
 # Opérations de traitement ultérieur prises en charge
 
-Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :
+Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :<br/>
 [![Passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
+Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
 ![Détails de la transaction SEPA](img/Credit_Agricole_SEPA_Direct_Debit_PPO_2_700px.png)
 
 Le prélèvement SEPA demande un certain temps avant que la transaction ne soit confirmée. *Les transactions ne sont visibles dans la table des transactions que si leur statut a été validé avec succès.*

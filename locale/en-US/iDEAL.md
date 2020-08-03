@@ -3,9 +3,9 @@ iDEAL is a popular e-commerce payment method in the Netherlands. Consumers can m
 # iDEAL Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole iDEAL.**</br>
+3. Scroll down to **iDEAL.**</br>
   [![iDEAL Configuration](img/thumbs/Credit_Agricole_iDEAL_option_700px.png)](img/Credit_Agricole_iDEAL_option.png)
-4. Click either **Crédit Agricole iDEAL** or the **Set up** button (on the right) to open the configuration page:</br>
+4. Click either **iDEAL** or the **Set up** button (on the right) to open the configuration page:</br>
   [![iDEAL Configuration](img/thumbs/Credit_Agricole_iDEAL_Configuration_700px.png)](img/Credit_Agricole_iDEAL_Configuration_new.png)
 
 ## Payment Action
@@ -31,10 +31,10 @@ If this feature is **Enabled,** additional data will be sent for the purpose of 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:
+To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Crédit Agricole Payment Gateway Transaction](img/Credit_Agricole_PPO_iDEAL.png)
 
 iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.

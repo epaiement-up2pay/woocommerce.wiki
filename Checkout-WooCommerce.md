@@ -9,7 +9,7 @@ Par défaut, la page de checkout WooCommerce affiche les champs de saisie / info
 4. [Mode de paiement](Accueil#modes-de-paiement-acceptés) sélectionné
 5. Avis relatif à la politique de confidentialité
 
-[![Page de checkout](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.jpg)](img/Credit_Agricole_Checkout_Page_ed.jpg)
+[![Page de checkout](img/thumbs/Credit_Agricole_Checkout_Page_ed_scal.png)](img/Credit_Agricole_Checkout_Page_ed.png)
 
 ### Détails de facturation
 
@@ -35,7 +35,7 @@ Vous pouvez modifier la cardinalité (à savoir obligatoire/optionnel/caché) de
 2. Allez jusqu'à **Personnaliser/WooCommerce/Validation de la commande.**
 
 3. Sélectionnez la valeur souhaitée dans la liste déroulante : <br/> 
-[![Champ Personnalisation](img/thumbs/Credit_Agricole_Cusotmize_Cardinality_Fields_ed_scal_2.png)](img/Credit_Agricole_Customize_Cardinality_Fields_ed_2.png)
+[![Champ Personnalisation](img/thumbs/Credit_Agricole_Customize_Cardinality_Fields_ed_scal_2.png)](img/Credit_Agricole_Customize_Cardinality_Fields_ed_2.png)
 
 4. Cliquez sur **Publier** pour enregistrer les modifications.
 

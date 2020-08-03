@@ -1,7 +1,6 @@
 ## Configurer un mode de paiement
 Pour accéder à la page de configuration d’un mode de paiement spécifique, sélectionnez  
-**WooCommerce/Paramètres/Paiements** et sélectionnez le mode de paiement Crédit Agricole que vous souhaitez configurer (par ex. iDEAL) :
-
+**WooCommerce/Paramètres/Paiements** et sélectionnez le mode de paiement Crédit Agricole que vous souhaitez configurer (par ex. iDEAL) :<br/>
 ![Configurer un mode de paiement](img/Credit_Agricole_Configuration_V2.png)
 
 ### Options de configuration minimale

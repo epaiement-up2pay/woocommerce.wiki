@@ -1,13 +1,13 @@
-Masterpass ist ein kostenloser digitaler Wallet-Service. Es speichert Zahlungs- und Lieferinformationen, so dass Konsumenten Einkäufe tätigen können, ohne ihre Liefer-/Rechnungsadresse oder Kreditkartendaten erneut eingeben zu müssen.
+Masterpass ist ein kostenloser digitaler Wallet-Service. Es speichert Zahlungs- und Lieferinformationen, so dass Konsumenten Einkäufe tätigen können, ohne ihre Liefer-/Rechnungsadresse oder Kartendaten erneut eingeben zu müssen.
 
 Ein Masterpass-Wallet funktioniert mit allen gängigen Kredit-, Debit- und Prepaid-Karten wie Mastercard, Maestro, Diners Club International, Discover, Visa und American Express.
 
 # Masterpass-Konfiguration
 1. Wählen Sie **WooCommerce/Einstellungen.**
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
-3. Scrollen Sie nach unten bis **Crédit Agricole Masterpass.**</br>
+3. Scrollen Sie nach unten bis **Masterpass.**</br>
   [![Masterpass-Konfiguration](img/thumbs/Credit_Agricole_Masterpass_option_700px.png)](img/Credit_Agricole_Masterpass_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Masterpass** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Masterpass** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
 [![Masterpass-Konfiguration](img/thumbs/Credit_Agricole_Masterpass_Configuration_700px.png)](img/Credit_Agricole_Masterpass_Configuration_new.png)
 
 ## Zahlungsaktion
@@ -23,11 +23,11 @@ Masterpass-Zahlungen können mit zwei verschiedenen Zahlungsaktionen durchgefüh
   * Die in der WooCommerce-Auftragsverwaltung erstellte Bestellung wird als **In Bearbeitung** gekennzeichnet.
 
 ## Deskriptor
-Der Deskriptor ist der Text, der die Bestellung eines Konsumenten beschreibt. Dieser Text ist auf dem vom Kreditkartenunternehmen ausgestellten Kontoauszug ersichtlich. Der Deskriptor liefert dem Konsumenten Informationen, indem er eine bestimmte Belastung des Konsumentenkontos mit dem dazugehörigen Kauf in Ihrem Onlineshop in Verbindung bringt.  
+Der Deskriptor ist der Text, der die Bestellung eines Konsumenten beschreibt. Dieser Text ist auf dem vom Kartenunternehmen ausgestellten Kontoauszug ersichtlich. Der Deskriptor liefert dem Konsumenten Informationen, indem er eine bestimmte Belastung des Konsumentenkontos mit dem dazugehörigen Kauf in Ihrem Onlineshop in Verbindung bringt.  
 
 * Wenn der Deskriptor **Deaktiviert** ist, generiert der Issuer/Acquirer für jeden Kauf einen Standardeintrag.
 
-* Wenn der Deskriptor **Aktiviert** ist, besteht der Standard-Deskriptortext aus den ersten 9 Zeichen des Shop-Namens und der Bestellnummer.</br>
+* Wenn der Deskriptor **Aktiviert** ist, besteht der Standard-Deskriptortext aus den ersten 9 Zeichen des Shop-Namens und der Bestellnummer.<br/>
 Zum Ändern des Deskriptors verwenden Sie die Methode ``create_descriptor`` in der Datei ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
 
   **Daten und Struktur:**
@@ -41,7 +41,7 @@ Zum Ändern des Deskriptors verwenden Sie die Methode ``create_descriptor`` in d
 
   * Beachten Sie, dass je nach Kartensystem branchenspezifische Einschränkungen gelten.
 
-  * Die Crédit Agricole Bank erhält die Transaktionsdaten von der Crédit Agricole Processing Platform, sucht die Händleradresse, konsolidiert statische Adressdaten und dynamische Verkaufsdaten (einschließlich Händlername und Händlerstandort) und leitet die Informationen und die Zahlungsanfrage an den Issuer weiter. Die Menge an Informationen, die später auf der Kreditkartenabrechnung des Konsumenten erscheint, kann von Issuer zu Issuer variieren.
+  * Die Crédit Agricole Bank erhält die Transaktionsdaten von der Crédit Agricole Processing Platform, sucht die Händleradresse, konsolidiert statische Adressdaten und dynamische Verkaufsdaten (einschließlich Händlername und Händlerstandort) und leitet die Informationen und die Zahlungsanfrage an den Issuer weiter. Die Menge an Informationen, die später auf der Kartenabrechnung des Konsumenten erscheint, kann von Issuer zu Issuer variieren.
 
   * *Hinweis: Der Issuer entscheidet, welche der im dynamischen Deskriptor angegebenen Daten auf den Kontoauszug des Karteninhabers gedruckt werden. Daher kann Crédit Agricole nicht garantieren, dass die dynamischen Deskriptordaten vollständig auf den Kontoauszug des Karteninhabers gedruckt werden.*
 
@@ -55,10 +55,10 @@ Wenn diese Funktion **Aktiviert** ist, werden zusätzliche Daten zum Schutz vor 
 
 # Unterstützte Folgeoperationen
 
-Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:
+Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:
+Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:<br/>
 ![Transaktion Crédit Agricole Payment Gateway](img/Credit_Agricole_PPO_Masterpass.png)
 
 Abhängig von den Einstellungen für Ihre **Zahlungsaktion** stehen verschiedene Folgeoperationen zur Verfügung:

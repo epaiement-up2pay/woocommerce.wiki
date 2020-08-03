@@ -5,9 +5,9 @@ Le portefeuille Masterpass fonctionne avec les principales cartes de crédit, de
 # Configuration Masterpass
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Masterpass.**</br>
+3. Défilez jusqu’à **Masterpass.**<br/>
   [![Configuration Masterpass](img/thumbs/Credit_Agricole_Masterpass_option_700px.png)](img/Credit_Agricole_Masterpass_option.png)
-4. Cliquez sur **Masterpass** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :</br>
+4. Cliquez sur **Masterpass** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>
   [![Configuration Masterpass](img/thumbs/Credit_Agricole_Masterpass_Configuration_700px.png)](img/Credit_Agricole_Masterpass_Configuration_new.png)
 
 ## Action de paiement
@@ -28,7 +28,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Si le descripteur est **Désactivé,** l’émetteur/acquéreur génère une entrée par défaut pour chaque achat.
 
-* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.</br>
+* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.<br/>
 Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
 
   **Données et structure :**
@@ -56,10 +56,10 @@ Si cette option est **Activée,** des données supplémentaires seront envoyées
 
 # Opérations de traitement ultérieur prises en charge
 
-Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :
+Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :<br/>
 [![Passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
+Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
 ![Transaction via la passerelle de paiement Crédit Agricole](img/Credit_Agricole_PPO_Masterpass.png)
 
 En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur Masterpass :

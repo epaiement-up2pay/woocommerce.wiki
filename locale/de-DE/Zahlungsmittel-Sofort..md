@@ -3,9 +3,9 @@ Sofort (auch bekannt als Pay Now., Online Bank Transfer., früher bekannt als SO
 # Konfiguration von Sofort.
 1. Wählen Sie **WooCommerce/Einstellungen.**
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
-3. Scrollen Sie nach unten bis **Crédit Agricole Sofort.**</br>
+3. Scrollen Sie nach unten bis **Sofort.**</br>
 [![Liste der Zahlungen](img/thumbs/Credit_Agricole_Sofort_1_700px.png)](img/Credit_Agricole_Sofort_1.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Sofort.** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Sofort.** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
 [![Sofort.-Konfiguration](img/thumbs/Credit_Agricole_Sofort_config_2_700px.png)](img/Credit_Agricole_Sofort_config_2.png)
 
 ## Zahlungsaktion
@@ -21,16 +21,16 @@ Der Deskriptor ist der Text, der die Bestellung eines Konsumenten beschreibt. Di
 
 * Für Sofort *muss* jeder Request/Response den Deskriptor enthalten. Die Extension stellt sicher, dass der Deskriptor bei jedem Request/Response gesendet wird.
 * Standardmäßig besteht der Deskriptor aus den ersten 9 Zeichen des Shop-Namens und der Bestellnummer.
-</br>Zum Ändern des Deskriptors verwenden Sie die Methode ``create_descriptor`` in der Datei ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.  
+<br/>Zum Ändern des Deskriptors verwenden Sie die Methode ``create_descriptor`` in der Datei ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.  
     * Erlaubte Zeichen: ``Umlaut``, ``0-9``,``a-z``,``A-Z``, `` ``, ``+``, ``,``, ``-``, ``.``  
     * Max. Länge: 27 Zeichen.
 
 # Unterstützte Folgeoperationen
 
-Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:
+Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:
+Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:<br/>
 ![Transaktion Crédit Agricole Payment Gateway](img/Credit_Agricole_Sofort_trans_det.png)
 
 Sofort unterstützt die Folgeoperation **Rückerstattung** per SEPA-Überweisung. Weitere Informationen zur Aktivierung und Konfiguration von Rückerstattungen für Sofort finden Sie auf der Seite [SEPA-Überweisung](Zahlungsmittel-SEPA‐Überweisung).

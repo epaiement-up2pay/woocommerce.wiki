@@ -6,9 +6,9 @@
 
 1. Wählen Sie **WooCommerce/Einstellungen.**
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
-3. Scrollen Sie nach unten bis **Crédit Agricole SEPA-Lastschrift.**</br>
+3. Scrollen Sie nach unten bis **SEPA-Lastschrift.**</br>
 [![Liste der Zahlungen](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_1_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_1.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole SEPA-Lastschrift** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **SEPA-Lastschrift** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
 [![SEPA-Konfiguration](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_config_2_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_config_2.png)
 
 ## Creditor ID
@@ -20,7 +20,7 @@ Dies hängt stark von den lokalen Bestimmungen und Vorschriften ab. Je nach Herk
 
 Ein deutscher Händler muss eine Creditor ID bei der Bundesbank beantragen. Weitere Informationen zur Beantragung einer Creditor ID finden Sie unter [http://www.bundesbank.de](https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/sepa/glaeubiger-identifikationsnummer/glaeubiger-identifikationsnummer-642830).
 
-Ein österreichischer Händler muss eine Creditor ID bei der Österreichischen Nationalbank beantragen. Weitere Informationen zur Beantragung einer Creditor ID in Österreich finden Sie unter [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
+Ein österreichischer Händler muss eine Creditor ID bei der Österreichischen Nationalbank beantragen. Weitere Informationen zur Beantragung einer Creditor ID in Österreich finden Sie unter [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).<br/>
 
 [![SEPA Creditor](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_3_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_3.png)
 
@@ -40,7 +40,7 @@ SEPA-Lastschrift-Zahlungen erfordern eine vollständige Benachrichtigung von SEP
 Der Deskriptor ist der Text, der die Bestellung eines Konsumenten beschreibt. Dieser Text ist auf dem von der Bank ausgestellten Kontoauszug ersichtlich. Der Deskriptor liefert dem Konsumenten Informationen, indem er eine bestimmte Belastung des Konsumentenkontos mit dem dazugehörigen Kauf in Ihrem Onlineshop in Verbindung bringt.  
 
 * Wenn der Deskriptor **Deaktiviert** ist, wird für den Kontoauszug die Transaction Reference ID des Zahlungsdienstleisters angegeben.
-* Wenn der Deskriptor **Aktiviert** ist, besteht der Standard-Deskriptortext aus den ersten 9 Zeichen des Shop-Namens und der Bestellnummer.</br>
+* Wenn der Deskriptor **Aktiviert** ist, besteht der Standard-Deskriptortext aus den ersten 9 Zeichen des Shop-Namens und der Bestellnummer.<br/>
   Zum Ändern des statischen Deskriptors des Händlers verwenden Sie die Methode ``create_descriptor`` in der Datei ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
   * Max. Gesamt-Deskriptorlänge: 100 Zeichen.
 
@@ -56,11 +56,11 @@ Aktivieren Sie diese Funktion, um während des Bestellvorgangs ein Eingabefeld f
 
 # Unterstützte Folgeoperationen
 
-Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:
+Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:<br/>
 
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B:
+Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B:<br/>
 
 ![Transaktion Crédit Agricole Payment Gateway](img/Credit_Agricole_SEPA_Direct_Debit_PPO_2_700px.png)
 

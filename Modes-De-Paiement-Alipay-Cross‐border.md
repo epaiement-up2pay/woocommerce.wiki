@@ -3,9 +3,9 @@ Alipay Cross-border est l’un des systèmes de portefeuille électronique les p
 # Configuration Alipay Cross-border
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Alipay Cross-border.**</br>
+3. Défilez jusqu’à **Alipay Cross-border.**<br/>
   [![Configuration Alipay Cross-border](img/thumbs/Credit_Agricole_Alipay_option_small.png)](img/Credit_Agricole_Alipay_option.png)
-4. Cliquez sur **Alipay Cross-border** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :</br>
+4. Cliquez sur **Alipay Cross-border** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>
   [![Configuration Alipay Cross-border](img/thumbs/Credit_Agricole_Alipay_Cross-border.png)](img/Credit_Agricole_Alipay_Configuration.png)
 
 ## Action de paiement
@@ -18,7 +18,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Si le descripteur est **Désactivé,** l’émetteur/acquéreur génère une entrée par défaut pour chaque achat.
 
-* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande. </br> Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``. Longueur max. : 64 caractères.  
+* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande. <br/> Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``. Longueur max. : 64 caractères.  
 
 Activez cette option pour envoyer le descripteur à chaque demande/réponse.
 
@@ -29,10 +29,10 @@ Si cette option est **Activée,** des données supplémentaires seront envoyées
 
 # Opérations de traitement ultérieur prises en charge
 
-Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :
+Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :<br/>
 [![Passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
+Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
 ![Passerelle de paiement Crédit Agricole](img/Credit_Agricole_PPO_Alipay.png)
 
 Alipay Cross-border prend en charge l’opération de traitement ultérieur **Remboursement.**  

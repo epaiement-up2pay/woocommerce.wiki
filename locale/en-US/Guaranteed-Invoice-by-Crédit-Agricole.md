@@ -3,9 +3,9 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 # Guaranteed Invoice by Crédit Agricole Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole Guaranteed Invoice by Crédit Agricole.**</br>
+3. Scroll down to **Guaranteed Invoice by Crédit Agricole.**</br>
   [![Guaranteed Invoice by Crédit Agricole Configuration](img/thumbs/Credit_Agricole_Guaranteed_Invoice_option_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_option.png)
-4. Click either **Crédit Agricole Guaranteed Invoice by Crédit Agricole** or the **Set up** button (on the right) to open the configuration page:</br>
+4. Click either **Guaranteed Invoice by Crédit Agricole** or the **Set up** button (on the right) to open the configuration page:</br>
   [![Guaranteed Invoice by Crédit Agricole Configuration](img/thumbs/Credit_Agricole_Guaranteed_Invoice_Configuration_700px.png)](img/Credit_Agricole_Guaranteed_Invoice_Configuration.png)
 
 ## Payment Action
@@ -53,10 +53,10 @@ If this feature is **Enabled,** additional data will be sent for the purpose of 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:
+To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Crédit Agricole Payment Gateway Transaction](img/Credit_Agricole_PPO_Guaranteed_Invoice.png)
 
 After successful authorization, the following post-processing operations are possible:

@@ -6,9 +6,9 @@ With SEPA Direct Debit Core, creditors may collect payments in EUR both domestic
 
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole SEPA Direct Debit.**</br>
+3. Scroll down to **SEPA Direct Debit.**</br>
 [![List of payments](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_1_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_1.png)
-4. Click either **Crédit Agricole SEPA Direct Debit** or the **Set up** button (on the right) to open the configuration page:</br>
+4. Click either **SEPA Direct Debit** or the **Set up** button (on the right) to open the configuration page:</br>
 [![SEPA Configuration](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_config_2_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_config_2.png)
 
 ## Creditor ID
@@ -20,7 +20,7 @@ This strongly depends on the local rules and regulations. Depending on the count
 
 A German merchant needs to apply for a Creditor ID at the Bundesbank Deutschland. To learn more about how to apply for a Creditor ID, please refer to  [http://www.bundesbank.de](https://www.bundesbank.de/en/tasks/payment-systems/sepa/creditor-identifier).
 
-An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
+An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).<br/>
 
 [![SEPA Creditor](img/thumbs/Credit_Agricole_SEPA_Direct_Debit_3_700px.png)](img/Credit_Agricole_SEPA_Direct_Debit_3.png)
 
@@ -40,7 +40,7 @@ SEPA Direct Debit payments require a notification from SEPA to be completed. The
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  
 
 * If the descriptor  is **Disabled,** the Provider Transaction Reference ID is provided for the bank statement.
-* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.</br>
+* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.<br/>
   * To modify the descriptor, use the method ``create_descriptor`` in the file ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
   * Max. total descriptor length: 100 characters.
 
@@ -56,10 +56,10 @@ Enable this feature to display an input field for the consumer's BIC during chec
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:
+To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![SEPA Transaction details](img/Credit_Agricole_SEPA_Direct_Debit_PPO_2_700px.png)
 
 SEPA Direct Debit requires some time to confirm a transaction. *Transactions are only visible in the transaction table if they have been confirmed as successful.*

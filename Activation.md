@@ -5,7 +5,7 @@ Un contrat d’acceptation avec Crédit Agricole doit être conclu avant que vos
 
 ---
 
-Ouvrez la [page de configuration du mode de paiement sélectionné](La-Configuration) :
+Ouvrez la [page de configuration du mode de paiement sélectionné](La-Configuration) :<br/>
 
 ![Activation](img/Credit_Agricole_Going_Live.png)
 

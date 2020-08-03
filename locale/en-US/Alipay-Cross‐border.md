@@ -3,9 +3,9 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 # Alipay Cross-border Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole Alipay Cross-border.**</br>
+3. Scroll down to **Alipay Cross-border.**</br>
   [![Alipay Cross-border Configuration](img/thumbs/Credit_Agricole_Alipay_option_small.png)](img/Credit_Agricole_Alipay_option.png)
-4. Click either **Crédit Agricole Alipay Cross-border** or the **Set up** button (on the right) to open the configuration page:</br>
+4. Click either **Alipay Cross-border** or the **Set up** button (on the right) to open the configuration page:</br>
   [![Alipay Cross-border Configuration](img/thumbs/Credit_Agricole_Alipay_Cross-border.png)](img/Credit_Agricole_Alipay_Configuration.png)
 
 ## Payment Action
@@ -17,7 +17,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
 
 * If the descriptor is **Disabled,** the issuer/acquirer generates a default entry for each purchase.
 
-* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number. </br> To modify the descriptor, use the method ``create_descriptor`` in the file ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``. Max. length: 64 characters.  
+* If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number. <br/> To modify the descriptor, use the method ``create_descriptor`` in the file ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``. Max. length: 64 characters.  
 
 Enable this feature to send the descriptor with each request/response.
 
@@ -28,10 +28,10 @@ If this feature is **Enabled,** additional data will be sent for the purpose of 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:
+To access post-processing operations, go to **Crédit Agricole Payment Gateway** to open the transaction table, which lists all successful transactions:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Crédit Agricole Payment Gateway Transaction](img/Credit_Agricole_PPO_Alipay.png)
 
 Alipay Cross-border supports the post-processing operation **Refund.**  

@@ -6,9 +6,9 @@ SEPA Credit Transfer needs to be set up correctly in order for you to be able to
 
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole SEPA Credit Transfer.**</br>
+3. Scroll down to **SEPA Credit Transfer.**</br>
 [![List of payments](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_1_700px.png)](img/Credit_Agricole_SEPA_Credit_Transfer_1.png)
-4. Click either **Crédit Agricole SEPA Credit Transfer** or the **Set up** button (on the right) to open the configuration page:</br>
+4. Click either **SEPA Credit Transfer** or the **Set up** button (on the right) to open the configuration page:</br>
 [![SEPA Credit Transfer Configuration](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_config_700px.png)](img/Credit_Agricole_SEPA_Credit_Transfer_config_2.png)
 
 SEPA Credit Transfer is used to carry out a refund for the payment methods [iDEAL](iDEAL), [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort](Sofort.), i.e. to return funds to the consumer if delivered goods are faulty or do not meet consumers' expectations.

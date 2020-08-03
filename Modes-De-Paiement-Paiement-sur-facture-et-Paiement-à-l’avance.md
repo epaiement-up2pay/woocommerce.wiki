@@ -11,10 +11,10 @@ Qu’un marchand décide d’attendre le paiement ou livre immédiatement les ma
 # Configuration Paiement sur facture / Paiement à l’avance
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Paiement sur facture / Paiement à l’avance.**
+3. Défilez jusqu’à **Paiement sur facture / Paiement à l’avance.**<br/>
   [![Configuration Paiement sur facture / Paiement à l'avance](img/thumbs/Credit_Agricole_Payment_OI_IA_option_700px.png)](img/Credit_Agricole_Payment_OI_IA_option.png)
-4. Cliquez sur **Paiement sur facture / Paiement à l'avance** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :</br>
-  [![Configuration Paiement sur facture / Paiement à l’avance](img/thumbs/Credit_Agricole_Payment_OI_IA_Configuration_700px.png)](img/Credit_Agricole_Payment_OI_IA_Configuration.png)</br>
+4. Cliquez sur **Paiement sur facture / Paiement à l'avance** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>
+  [![Configuration Paiement sur facture / Paiement à l’avance](img/thumbs/Credit_Agricole_Payment_OI_IA_Configuration_700px.png)](img/Credit_Agricole_Payment_OI_IA_Configuration.png)<br/>
 
 Définissez le **Type de paiement** soit sur
  * Paiement sur facture ou sur
@@ -30,8 +30,8 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Si le descripteur est **Désactivé,** la banque du consommateur génère une entrée par défaut pour chaque achat.
 
-* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.</br>
-  Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.</br>
+* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.<br/>
+  Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.<br/>
   * Longueur max. : 100 caractères.
 
 Activez cette option pour envoyer le descripteur à chaque demande/réponse.
@@ -43,10 +43,10 @@ Si cette option est **Activée,** des données supplémentaires seront envoyées
 
 # Opérations de traitement ultérieur prises en charge
 
-Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :
+Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :<br/>
 [![Passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
+Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
 ![Transaction passerelle de paiement Crédit Agricole](img/Credit_Agricole_PPO_Payment_OI_IA.png)
 
 Les modes de paiement Paiement sur facture / Paiement à l’avance prennent en charge l’opération de traitement ultérieur **Annuler.**  

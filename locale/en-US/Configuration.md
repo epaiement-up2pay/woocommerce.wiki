@@ -1,6 +1,6 @@
 ## Configuring a Payment Method
 To access the payment-method-specific configuration page, select  
-**WooCommerce/Settings/Payments** and select the specific Crédit Agricole payment method you want to configure (e.g. Crédit Agricole iDEAL):
+**WooCommerce/Settings/Payments** and select the specific Crédit Agricole payment method you want to configure (e.g. iDEAL):
 ![Configuring a Payment Method](img/Credit_Agricole_Configuration_V2.png)
 
 ### Minimum Configuration Options
@@ -15,7 +15,7 @@ Enter the **MAID** as provided in your Crédit Agricole contract. You receive a 
 Enter the **Secret Key** as provided in your Crédit Agricole contract. You receive a unique **Secret Key** for each payment method.
 * **Credentials (Username, Password)** for Crédit Agricole server connection (Crédit Agricole Payment Gateway):  
   * For [going live](Going-Live), you will receive credentials after having concluded a Crédit Agricole contract.  
-  * Click [here](Testing) for test credentials. 
+  * Click [here](Testing) for test credentials.
 
 
 ### Authorization and Purchase

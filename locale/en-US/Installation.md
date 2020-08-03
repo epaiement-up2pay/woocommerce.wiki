@@ -23,11 +23,11 @@ Install the following PHP libraries/modules:
 <!--Start Exclusion--><!--Stop Exclusion-->
   1. To download the extension, go to [Releases](https://github.com/epaiement-up2pay/woocommerce/releases) and download the latest
   ``woocommerce-credit-agricole-ee.zip`` file.
-  2. In your WordPress admin interface, click **Plugins/Add New/Upload Plugin:**
+  2. In your WordPress admin interface, click **Plugins/Add New/Upload Plugin:**<br/>
   ![Installing the Extension](img/Credit_Agricole_Installation_1_V2.png)
 
-  3. Select the ``woocommerce-credit-agricole-ee.zip`` file you have downloaded and click **Install Now.**</br>
-  4. Click the **Activate Plugin** button.</br>
+  3. Select the ``woocommerce-credit-agricole-ee.zip`` file you have downloaded and click **Install Now.**<br/>
+  4. Click the **Activate Plugin** button.<br/>
 
   5. The installation and activation process is completed. Now you need to [configure](Configuration) the extension separately for each payment method.   
 

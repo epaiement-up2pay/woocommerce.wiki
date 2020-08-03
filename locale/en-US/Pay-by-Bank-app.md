@@ -5,8 +5,8 @@ Pay by Bank app is currently *available only in the UK.* You can use Pay by Bank
 # Pay by Bank app Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole Pay by Bank app.**
-4. Click either **Crédit Agricole Pay by Bank app** or the **Set up** button (on the right) to open the configuration page.
+3. Scroll down to **Pay by Bank app.**
+4. Click either **Pay by Bank app** or the **Set up** button (on the right) to open the configuration page.
 
 ## Payment Action
 Pay by Bank app payment allows only payment action **Purchase,** which triggers the transaction type **debit** for Pay by Bank app.  

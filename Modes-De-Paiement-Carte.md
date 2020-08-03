@@ -3,9 +3,9 @@ Le paiement par carte est l’un des modes de paiement les plus fréquemment uti
 # Configuration Carte
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Carte.**</br>
+3. Défilez jusqu’à **Carte.**<br/>
   [![Configuration Carte](img/thumbs/Credit_Agricole_Credit_Card_option_700px.png)](img/Credit_Agricole_Credit_Card_option.png)
-4. Cliquez sur **Carte** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :</br>
+4. Cliquez sur **Carte** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>
   [![Configuration Carte](img/thumbs/Credit_Agricole_Credit_Card_Configuration_scal.png)](img/Credit_Agricole_Credit_Card_Configuration.png)
 
 ## Plafonds avec et sans 3D Secure
@@ -18,7 +18,7 @@ Les six exemples ci-après vous aident à définir les plafonds en fonction de l
 
 ### 3D Secure uniquement via MAID 3D Secure
 
-Vous pouvez également exiger que tous vos paiements soient effectués avec 3D Secure en saisissant uniquement votre **MAID 3D Secure** et votre **Secret Key 3D Secure.** Les champs **MAID** et **Secret Key** sont vides :
+Vous pouvez également exiger que tous vos paiements soient effectués avec 3D Secure en saisissant uniquement votre **MAID 3D Secure** et votre **Secret Key 3D Secure.** Les champs **MAID** et **Secret Key** sont vides :<br/>
 [![Configuration de 3D Secure](img/thumbs/Credit_Agricole_Credit_Card_Configuration_2_700px.png)](img/Credit_Agricole_Credit_Card_Configuration_2.png)
 
 Dans ce cas de figure, les valeurs plafonds 3D Secure définies ne sont pas prises en compte et tous les paiements sont traités avec 3D Secure.
@@ -37,7 +37,7 @@ Deux actions de paiement différentes sont possibles avec le mode de paiement Ca
 ## Indicateur de défi
 Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
 
-> _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
+> _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP 2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
 
 Options disponibles :
 
@@ -53,7 +53,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Si le descripteur est **Désactivé,** l’émetteur/acquéreur génère une entrée par défaut pour chaque achat.
 
-* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.</br>
+* Si le descripteur est **Activé,** le texte du descripteur par défaut est composé des 9 premiers caractères du nom de la boutique et du numéro de commande.<br/>
 Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.
 
   **Données et structure :**  
@@ -93,11 +93,10 @@ Si cette option est **Activée,** les consommateurs seront invités à enregistr
 
 # Opérations de traitement ultérieur prises en charge
 
-Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :
-
+Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :<br/>
 [![Passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
+Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
 
 ![Transaction via la passerelle de paiement Crédit Agricole](img/Credit_Agricole_PPO_Credit_Card.png)
 

@@ -23,7 +23,7 @@ Testen Sie die Crédit Agricole WooCommerce Extension jetzt - *keine Kosten, kei
 
 Die Crédit Agricole WooCommerce Extension unterstützt die folgenden Zahlungsmittel:
 
-* [Kreditkarte](Zahlungsmittel-Kreditkarte)
+* [Kartenzahlungen](Zahlungsmittel-Kartenzahlungen)
 * [Alipay Cross-border](Zahlungsmittel-Alipay-Cross‐border)
 * [eps-Überweisung](Zahlungsmittel-eps‐Überweisung)
 * [Garantierter Kauf auf Rechnung mit Crédit Agricole](Zahlungsmittel-Garantierter-Kauf-auf-Rechnung-mit-Crédit-Agricole)
@@ -51,7 +51,13 @@ Sie können alle aufgeführten Zahlungsmittel kostenlos testen.
 - Japanisch
 - Koreanisch
 
+## Crédit Agricole Payment Page v2 Integration
+
+Die Crédit Agricole WooCommerce Extension bietet eine nahtlose Integration der [Crédit Agricole Payment Page v2](https://doc.wirecard.com/PaymentPageSolutions.html#PPv2).
+
+Crédit Agricole Payment Page v2 ist eine Online-Checkout-Lösung, die eine hochgradig individualisierbare Benutzeroberfläche mit einer sicheren und reibungslosen Zahlungsabwicklung verbindet. Sie ermöglicht es Ihnen, das Erscheinungsbild Ihrer Bezahlseite anzupassen und so die Nutzererfahrung Ihrer Kunden zu verbessern.
+
 ## Zusätzliche Zahlungsmittel
 
-Fügen Sie weitere Zahlungsmittel mit der [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) oder mit unserer [Crédit Agricole REST API](https://doc.wirecard.com) hinzu.</br>
+Fügen Sie weitere Zahlungsmittel mit der [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) oder mit unserer [Crédit Agricole REST API](https://doc.wirecard.com) hinzu.<br/>
 Möchten Sie etwas beitragen? Senden Sie uns einen Pull-Request direkt hier auf GitHub und wir werden uns mit Ihnen in Verbindung setzen.  

@@ -6,9 +6,9 @@ Une configuration correcte du virement SEPA est requise pour pouvoir effectuer l
 
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Virement SEPA.**</br>
+3. Défilez jusqu’à **Virement SEPA.**<br/>
   [![Liste des paiements](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_1_700px.png)](img/Credit_Agricole_SEPA_Credit_Transfer_1.png)
-4. Cliquez sur **Virement SEPA** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration : </br>
+4. Cliquez sur **Virement SEPA** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration : <br/>
   [![Configuration Virement SEPA](img/thumbs/Credit_Agricole_SEPA_Credit_Transfer_config_700px.png)](img/Credit_Agricole_SEPA_Credit_Transfer_config_2.png)
 
 Le virement SEPA est utilisé pour effectuer un remboursement avec les modes de paiement [iDEAL](Modes-De-Paiement-iDEAL), [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA) et [Sofort](Modes-De-Paiement-Sofort.), par ex. pour rembourser le client si les articles livrés sont défectueux ou ne répondent pas aux attentes du client.

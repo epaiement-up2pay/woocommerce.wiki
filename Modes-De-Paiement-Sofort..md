@@ -3,9 +3,9 @@ Sofort (appelé également Pay Now., Transfert bancaire en ligne., précédemmen
 # Configuration Sofort.
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **Sofort.**</br>
+3. Défilez jusqu’à **Sofort.**<br/>
   [![Liste de paiements](img/thumbs/Credit_Agricole_Sofort_1_700px.png)](img/Credit_Agricole_Sofort_1.png)
-4. Cliquez sur **Sofort.** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :</br>
+4. Cliquez sur **Sofort.** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>
   [![Configuration Sofort.](img/thumbs/Credit_Agricole_Sofort_config_2_700px.png)](img/Credit_Agricole_Sofort_config_2.png)
 
 ## Action de paiement
@@ -21,16 +21,16 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Avec le mode de paiement Sofort, le descripteur est *requis* à chaque demande/réponse. L’extension assure que le descripteur est envoyé à chaque demande/réponse.
 Le texte du descripteur est composé par défaut des 9 premiers caractères du nom de la boutique et du numéro de commande.
-</br> Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.  
+<br/> Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.  
     * Caractères autorisés : ``voyelles infléchies``, ``0-9``,``a-z``,``A-Z``, `` ``, ``+``, ``,``, ``-``, ``.``  
     * Longueur max. : 27 caractères.
 
 # Opérations de traitement ultérieur prises en charge
 
-Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :
+Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :<br/>
 [![Passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
+Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
 ![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/Credit_Agricole_Sofort_trans_det.png)
 
 Sofort prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via Sofort, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).

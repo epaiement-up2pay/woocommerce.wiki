@@ -3,9 +3,9 @@ PayPal is a global e-commerce business, processing internet payments and money t
 # PayPal Configuration
 1. Select **WooCommerce/Settings.**
 2. Click the **Payments** tab.
-3. Scroll down to **Crédit Agricole PayPal.**
+3. Scroll down to **PayPal.**
 [![List of payments](img/thumbs/Credit_Agricole_PayPal_option_700px.png)](img/Credit_Agricole_PayPal_option.png)
-4. Click either **Crédit Agricole PayPal** or the **Set up** button (on the right) to open the configuration page:  
+4. Click either **PayPal** or the **Set up** button (on the right) to open the configuration page:  
 [![PayPal Configuration](img/thumbs/Credit_Agricole_PayPal_700px.png)](img/Credit_Agricole_PayPal.png)
 
 ## Payment Action
@@ -41,10 +41,10 @@ If this feature is **Enabled**, additional data will be sent for the purpose of 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Crédit Agricole Payment Gateway**  to open the transaction table, which lists all successful transactions:
+To access post-processing operations, go to **Crédit Agricole Payment Gateway**  to open the transaction table, which lists all successful transactions:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Crédit Agricole Payment Gateway Transactiondetails](img/Credit_Agricole_PayPal_transdet.png)
 
 Depending on your **Payment Action** settings, there are different options for the PayPal post-processing operation workflow:

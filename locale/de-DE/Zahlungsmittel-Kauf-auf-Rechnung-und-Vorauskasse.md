@@ -11,9 +11,9 @@ Die Entscheidung, ob ein Händler auf die Zahlung wartet oder sofort Waren/Diens
 # Konfiguration von Kauf auf Rechnung/Vorauskasse
 1. Wählen Sie **WooCommerce/Einstellungen.**
 2. Klicken Sie auf die Registerkarte **Zahlungen.**
-3. Scrollen Sie nach unten bis **Crédit Agricole Kauf auf Rechnung/Vorauskasse.**
+3. Scrollen Sie nach unten bis **Kauf auf Rechnung/Vorauskasse.**
 [![Konfiguration von Kauf auf Rechnung/Vorauskasse](img/thumbs/Credit_Agricole_Payment_OI_IA_option_700px.png)](img/Credit_Agricole_Payment_OI_IA_option.png)
-4. Klicken Sie entweder auf die Schaltfläche **Crédit Agricole Kauf auf Rechnung/Vorauskasse** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
+4. Klicken Sie entweder auf die Schaltfläche **Kauf auf Rechnung/Vorauskasse** oder auf die Schaltfläche **Einrichten** (rechts), um die Konfigurationsseite zu öffnen:</br>
 [![Konfiguration von Kauf auf Rechnung/Vorauskasse](img/thumbs/Credit_Agricole_Payment_OI_IA_Configuration_700px.png)](img/Credit_Agricole_Payment_OI_IA_Configuration.png)</br>
 
 Stellen Sie das **Zahlungsmittel** auf entweder
@@ -30,8 +30,8 @@ Der Deskriptor ist der Text, der die Bestellung eines Konsumenten beschreibt. Di
 
 * Wenn der Deskriptor **Deaktiviert** ist, generiert die Bank des Konsumenten für jeden Kauf einen Standardeintrag.
 
-* Wenn der Deskriptor **Aktiviert** ist, besteht der Standard-Deskriptortext aus den ersten 9 Zeichen des Shop-Namens und der Bestellnummer.</br>
-  * Zum Ändern des Deskriptors verwenden Sie die Methode ``create_descriptor`` in der Datei ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.</br>
+* Wenn der Deskriptor **Aktiviert** ist, besteht der Standard-Deskriptortext aus den ersten 9 Zeichen des Shop-Namens und der Bestellnummer.<br/>
+  * Zum Ändern des Deskriptors verwenden Sie die Methode ``create_descriptor`` in der Datei ``woocommerce-credit-agricole-ee/credit-agricole-woocommerce-extension/classes/helper/class-additional-information.php``.<br/>
   * Max. Länge: 100 Zeichen.
 
 Aktivieren Sie diese Funktion, um den Deskriptor bei jedem Request/Response zu senden.
@@ -43,10 +43,10 @@ Wenn diese Funktion **Aktiviert** ist, werden zusätzliche Daten zum Schutz vor 
 
 # Unterstützte Folgeoperationen
 
-Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:
+Um auf Folgeoperationen zuzugreifen, öffnen Sie unter **Crédit Agricole Payment Gateway** die Transaktionstabelle, die alle erfolgreichen Transaktionen auflistet:<br/>
 [![Crédit Agricole Payment Gateway](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:
+Klicken Sie auf eine **Transaction ID,** um die Transaktionsdetailansicht zu öffnen. Sie zeigt alle verfügbaren Folgeoperationen an, z. B.:<br/>
 ![Transaktion Crédit Agricole Payment Gateway](img/Credit_Agricole_PPO_Payment_OI_IA.png)
 
 Kauf auf Rechnung/Vorauskasse unterstützt die Folgeoperation **Stornierung.**  

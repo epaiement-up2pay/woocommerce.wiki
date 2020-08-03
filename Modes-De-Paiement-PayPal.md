@@ -3,10 +3,9 @@ PayPal est un service mondial de paiement en ligne qui traite les paiements en l
 # Configuration PayPal
 1. Sélectionnez **WooCommerce/Paramètres.**
 2. Cliquez sur l’onglet **Paiements.**
-3. Défilez jusqu’à **PayPal.**</br>
+3. Défilez jusqu’à **PayPal.**<br/>
   [![Liste de paiements](img/thumbs/Credit_Agricole_PayPal_option_700px.png)](img/Credit_Agricole_PayPal_option.png)
-4. Cliquez sur **PayPal** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :  
-  [![Configuration PayPal](img/thumbs/Credit_Agricole_PayPal_700px.png)](img/Credit_Agricole_PayPal.png)
+4. Cliquez sur **PayPal** ou sur le bouton **Configurer** (à droite) pour ouvrir la page de configuration :<br/>[![Configuration PayPal](img/thumbs/Credit_Agricole_PayPal_700px.png)](img/Credit_Agricole_PayPal.png)
 
 ## Action de paiement
 Deux actions de paiement différentes sont possibles avec le mode de paiement PayPal :  
@@ -41,10 +40,10 @@ Si cette fonctionnalité est **Activée,** des données supplémentaires seront 
 
 # Opérations de traitement ultérieur prises en charge
 
-Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :
+Pour accéder aux opérations de traitement ultérieur, allez sur **Passerelle de paiement Crédit Agricole** pour ouvrir le tableau des transactions où toutes les transactions réussies sont listées :<br/>
 [![Passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Payment_Gateway_page_1_700px.png)](img/Credit_Agricole_Payment_Gateway_page_1.png)
 
-Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
+Cliquez sur un **Identifiant de transaction** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
 ![Détails de la transaction de la passerelle de paiement Crédit Agricole](img/Credit_Agricole_PayPal_transdet.png)
 
 En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur PayPal :
