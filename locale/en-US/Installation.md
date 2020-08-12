@@ -19,6 +19,18 @@ Install the following PHP libraries/modules:
 * XML
 * Intl
 
+## Browser compatibility
+<b>Supported desktop browsers</b>
+* Chrome
+* Safari (MacOS)
+* Firefox
+* Edge
+* Internet Explorer 11
+
+<b>Supported mobile browsers</b>
+* Chrome
+* Safari
+
 ## Installing the Extension
 <!--Start Exclusion--><!--Stop Exclusion-->
   1. To download the extension, go to [Releases](https://github.com/epaiement-up2pay/woocommerce/releases) and download the latest

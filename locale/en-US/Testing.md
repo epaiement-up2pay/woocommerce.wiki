@@ -67,6 +67,29 @@ No further input required.
 
 > For additional information and test credentials, see [PayPal Test Credentials](https://doc.wirecard.com/PayPal_Main.html#PayPal_TestCredentials).
 
+**Keep in mind** <br/>
+PayPal has a feature that ensure that no merchant can send the same order number twice. If the order number has already been registered at PayPal side the following error message appears. This will be the case if you test with the pre-configured credentials using a fresh install of your Shop System.
+
+![Error message in case of duplicate order id](img/Credit_Agricole_PayPal_OrderNumber_Error.png)
+
+Approach to overcome this challenge:
+
+Add the following code snippet to either
+- your own [custom plugin](https://github.com/woocommerce/theme-customisations) (recommended)
+- the functions.php file of your theme (not recommended, since you will loose this on the next theme update)
+- or any other place outside the Wirecard WooCommerce Extension
+```
+add_filter( 'woocommerce_order_number', 'change_the_woocommerce_order_number' );
+
+function change_the_woocommerce_order_number( $order_id ) {
+  //generate a new random string every time - do not use in production
+  $prefix = substr(str_shuffle('ABCDEFGHIJKLMNOPQRSTUVWXYZ'), 0, 16);
+  // or create your own custom (random) string
+  //$prefix = 'YOUR_OWN_CUSTOM_RANDOMSTRING';
+  return $prefix . $order_id;
+}
+```
+
 ### Testing SEPA Direct Debit Payments
 
 | Name | IBAN |
